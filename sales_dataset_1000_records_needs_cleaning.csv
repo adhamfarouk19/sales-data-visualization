@@ -1,0 +1,1001 @@
+﻿Order_ID,Order_Date,Product,Category,Quantity,Unit_Price_EGP,Total_Sales_EGP,Region,Payment_Method
+ORD0001,2025-05-29,Backpack,Accessories,3,1358.52,4075.56,Giza,Mobile Wallet
+ORD0002,2025-08-03,Smartphone,Electronics,1,9737.93,9737.93,Alexandria,Mobile Wallet
+ORD0003,2025-02-01,Backpack,Accessories,2,1398.37,2796.74,Giza,Credit Card
+ORD0004,2025-12-18,Headphones,Electronics,5,1617.78,8088.90,Giza,Mobile Wallet
+ORD0005,2025-02-11,Smartphone,Electronics,1,10401.19,10401.19,Tanta,Bank Transfer
+ORD0006,2025-06-22,Headphones,Electronics,4,2126.76,8507.04,Cairo,Bank Transfer
+ORD0007,2025-07-01,Notebook,Stationery,5,28.88,144.40,Cairo,Bank Transfer
+ORD0008,2025-07-27,Notebook,Stationery,5,83.08,415.40,Giza,Cash
+ORD0009,2025-07-04,Office Chair,Furniture,2,3749.60,7499.20,Cairo,Mobile Wallet
+ORD0010,2025-11-06,Smartphone,Electronics,3,9120.22,27360.66,Tanta,Credit Card
+ORD0011,2025-06-13,Desk,Furniture,3,6624.38,19873.14,Giza,Mobile Wallet
+ORD0012,2025-05-20,Smartphone,Electronics,5,13361.80,66809.00,Alexandria,Cash
+ORD0013,2025-05-20,Laptop,Electronics,3,18269.01,54807.03,Mansoura,Cash
+ORD0014,2025-09-06,Office Chair,Furniture,3,2754.88,8264.64,Cairo,Credit Card
+ORD0015,2025-10-30,Backpack,Accessories,4,1118.22,4472.88,Mansoura,Credit Card
+ORD0016,2025-12-13,Office Chair,Furniture,3,5355.33,16065.99,Cairo,Credit Card
+ORD0017,2025-06-11,Laptop,Electronics,5,22271.71,111358.55,Alexandria,Cash
+ORD0018,2025-06-09,Headphones,Electronics,4,685.58,2742.32,Alexandria,Bank Transfer
+ORD0019,2025-10-06,Water Bottle,Accessories,1,226.38,226.38,Aswan,Credit Card
+ORD0020,2025-10-22,Office Chair,Furniture,5,5344.28,26721.40,,Mobile Wallet
+ORD0021,2025-09-07,Laptop,Electronics,4,26209.70,104838.80,Giza,Bank Transfer
+ORD0022,2025-04-22,Water Bottle,Accessories,1,341.19,341.19,Giza,Bank Transfer
+ORD0023,2025-11-03,Notebook,Stationery,2,97.73,195.46,Cairo,Bank Transfer
+ORD0024,2025-03-28,Laptop,Electronics,3,31501.15,94503.45,Tanta,Credit Card
+ORD0025,2025-04-19,Notebook,Stationery,3,37.91,113.73,Alexandria,Bank Transfer
+ORD0026,2025-09-23,Notebook,Stationery,4,69.36,277.44,Cairo,Cash
+ORD0027,2025-10-11,Office Chair,Furniture,5,5124.91,25624.55,Giza,Bank Transfer
+ORD0028,2025-03-12,Water Bottle,Accessories,4,311.03,1244.12,Tanta,Bank Transfer
+ORD0029,2025-04-05,Water Bottle,Accessories,1,159.44,159.44,Cairo,Bank Transfer
+ORD0030,2025-05-17,Notebook,Stationery,3,40.84,122.52,Cairo,Cash
+ORD0031,2025-06-04,Laptop,Electronics,1,24603.97,24603.97,Tanta,Credit Card
+ORD0032,2025-04-24,  laptop ,Electronics,1,12008.97,12008.97,Aswan,Cash
+ORD0033,2025-01-30,Backpack,Accessories,1,799.51,799.51,Aswan,Cash
+ORD0034,2025-07-02,Office Chair,Furniture,5,2770.65,13853.25,Alexandria,Bank Transfer
+ORD0035,2025-06-23,Backpack,Accessories,1,902.04,902.04,Cairo,Cash
+ORD0036,2025-06-21,Desk,Furniture,3,3947.40,11842.20,Giza,Credit Card
+ORD0037,2025-05-11,Water Bottle,Accessories,3,199.49,598.47,Giza,Cash
+ORD0038,2025-09-05,Backpack,Accessories,3,1069.12,3207.36,Alexandria,Credit Card
+ORD0039,2025-10-20,Office Chair,Furniture,5,5442.59,27212.95,Giza,Mobile Wallet
+ORD0040,2025-07-18,Smartphone,Electronics,4,11812.79,47251.16,Tanta,Credit Card
+ORD0041,2025-06-12,Headphones,Electronics,2,1672.92,3345.84,Mansoura,Mobile Wallet
+ORD0042,2025-03-28,Backpack,Accessories,1,997.57,997.57,Aswan,Credit Card
+ORD0043,04/10/2025,Office Chair,Furniture,4,3824.89,15299.56,Mansoura,Credit Card
+ORD0044,2025-09-15,Desk,Furniture,2,4730.77,9461.54,Giza,Mobile Wallet
+ORD0045,2025-02-09,Laptop,Electronics,1,22690.00,22690.00,Mansoura,Cash
+ORD0046,2025-06-01,Backpack,Accessories,2,528.85,1057.70,Cairo,Mobile Wallet
+ORD0047,2025-03-18,Notebook,Stationery,4,49.10,196.40,Aswan,Mobile Wallet
+ORD0048,2025-10-22,Desk,Furniture,4,6385.43,25541.72,Tanta,Credit Card
+ORD0049,2025-12-01,Backpack,Accessories,1,1346.25,1346.25,Aswan,Mobile Wallet
+ORD0050,2025-07-09,Office Chair,Furniture,2,2588.95,5177.90,Aswan,Bank Transfer
+ORD0051,2025-06-07,Backpack,Accessories,3,1342.14,4026.42,Mansoura,Credit Card
+ORD0052,2025-10-19,Notebook,Stationery,1,27.64,27.64,Tanta,Cash
+ORD0053,2025-11-09,Notebook,Stationery,4,55.29,221.16,Alexandria,Mobile Wallet
+ORD0054,2025-04-20,Water Bottle,Accessories,2,283.03,566.06,Giza,Credit Card
+ORD0055,2025-11-21,Notebook,Stationery,2,42.25,84.50, cairo ,Cash
+ORD0056,2025-09-14,Water Bottle,Accessories,2,175.86,351.72,Giza,Bank Transfer
+ORD0057,2025-08-12,Water Bottle,Accessories,1,115.45,115.45,Mansoura,Credit Card
+ORD0058,2025-12-21,Backpack,Accessories,4,860.33,3441.32,Giza,Mobile Wallet
+ORD0059,2025-09-10,Backpack,Accessories,2,1250.69,2501.38,Cairo,Bank Transfer
+ORD0060,2025-11-30,Smartphone,Electronics,4,16604.86,66419.44,Mansoura,Cash
+ORD0061,2025-08-30,Headphones,Electronics,4,560.60,2242.40,Giza,Credit Card
+ORD0062,2025-03-05,Headphones,Electronics,3,EGP 793.31,2379.93,Alexandria,Bank Transfer
+ORD0063,2025-11-10,Laptop,Electronics,1,30586.67,30586.67,Aswan,Mobile Wallet
+ORD0064,2025-10-16,Desk,Furniture,4,4828.14,19312.56,Cairo,Cash
+ORD0065,2025-02-06,Desk,Furniture,5,5253.17,26265.85,Aswan,Cash
+ORD0066,2025-09-04,Desk,Furniture,3,5272.37,15817.11,Giza,Cash
+ORD0067,2025-08-17,Laptop,Electronics,3,23211.25,69633.75,Alexandria,Bank Transfer
+ORD0068,2025-02-28,Notebook,Stationery,2,25.59,51.18,Alexandria,Credit Card
+ORD0069,2025-02-10,Backpack,Accessories,1,991.88,991.88,Cairo,Bank Transfer
+ORD0070,2025-04-11,Smartphone,Electronics,4,8579.51,34318.04,Tanta,Bank Transfer
+ORD0071,2025-10-31,Laptop,Electronics,3,18254.86,54764.58,Cairo,Cash
+ORD0072,2025-11-26,Headphones,Electronics,4,940.71,3762.84,Alexandria,Mobile Wallet
+ORD0073,2025-02-15,Notebook,Stationery,5,26.25,131.25,Mansoura,Cash
+ORD0073,2025-10-02,Water Bottle,Accessories,1,316.52,316.52,Alexandria,Bank Transfer
+ORD0075,2025-11-27,Laptop,Electronics,4,19303.92,77215.68,Mansoura,Mobile Wallet
+ORD0076,2025-03-20,Smartphone,Electronics,5,16141.05,80705.25,Cairo,Mobile Wallet
+ORD0077,2025-10-20,Laptop,Electronics,2,29787.35,59574.70,Aswan,Credit Card
+ORD0078,2025-02-25,Desk,Furniture,4,6074.51,24298.04,Mansoura,Cash
+ORD0079,2025-12-12,Water Bottle,Accessories,5,190.72,953.60,Alexandria,Credit Card
+ORD0080,2025-04-24,Backpack,Accessories,5,485.84,2429.20,Alexandria,Credit Card
+ORD0081,2025-04-19,Notebook,Stationery,4,48.61,194.44,Tanta,Cash
+ORD0082,2025-08-14,Office Chair,Furniture,5,3531.03,17655.15,Mansoura,Mobile Wallet
+ORD0083,2025-03-04,Backpack,Accessories,5,405.07,2025.35,Giza,Cash
+ORD0084,2025-12-31,Desk,Furniture,1,6499.35,6499.35,Alexandria,Bank Transfer
+ORD0085,2025-09-24,Backpack,Accessories,1,910.99,910.99,Cairo,Cash
+ORD0086,2025-12-08,Notebook,Stationery,5,49.10,245.50,Giza,Mobile Wallet
+ORD0087,2025-05-17,,Stationery,5,42.90,214.50,Tanta,Bank Transfer
+ORD0088,2025-03-12,Water Bottle,Accessories,1,114.64,114.64,Mansoura,Credit Card
+ORD0089,2025-01-04,Water Bottle,Accessories,5,81.97,409.85,Giza,Bank Transfer
+ORD0090,2025-04-09,Backpack,Accessories,4,454.39,1817.56,Giza,Credit Card
+ORD0091,2025-08-28,Laptop,Electronics,5,31151.36,155756.80,Alexandria,Credit Card
+ORD0092,2025-12-25,Water Bottle,Accessories,2,339.77,679.54,Alexandria,Mobile Wallet
+ORD0093,2025-02-23,Water Bottle,Accessories,4,104.19,416.76,Giza,Bank Transfer
+ORD0094,2025-09-22,Office Chair,Furniture,3,2178.08,6534.24,Aswan,Mobile Wallet
+ORD0095,2025-07-20,Notebook,Stationery,4,44.57,178.28,Cairo,Bank Transfer
+ORD0096,2025-04-19,Desk,Furniture,2,6793.58,13587.16,Giza,Cash
+ORD0097,2025-01-21,Laptop,Electronics,3,19592.07,58776.21,Giza,Mobile Wallet
+ORD0098,2025-03-31,Notebook,Stationery,2,40.74,81.48,Giza,Cash
+ORD0099,2025-12-01,Water Bottle,Accessories,1,272.31,272.31,Mansoura,Bank Transfer
+ORD0100,2025-08-27,Backpack,Accessories,3,895.66,2686.98,Tanta,Cash
+ORD0101,2025-03-27,Laptop,Electronics,1,18889.22,18889.22,Alexandria,Bank Transfer
+ORD0102,2025-04-06,Laptop,Electronics,2,29532.53,59065.06,Alexandria,Credit Card
+ORD0103,2025-10-16,Notebook,Stationery,3,61.66,184.98,Mansoura,Mobile Wallet
+ORD0104,2025-11-03,Backpack,Accessories,2,527.37,1054.74,Mansoura,Mobile Wallet
+ORD0105,2025-02-01,Water Bottle,Accessories,5,163.77,818.85,Aswan,Mobile Wallet
+ORD0106,2025-06-05,Headphones,Electronics,3,574.72,1724.16,Cairo,Cash
+ORD0107,2025-04-19,Notebook,Stationery,5,33.55,167.75,Cairo,Mobile Wallet
+ORD0108,2025-09-01,Headphones,Electronics,4,2190.37,8761.48,Alexandria,Credit Card
+ORD0109,2025-11-08,Water Bottle,Accessories,4,339.32,1357.28,Giza,Bank Transfer
+ORD0110,2025-04-09,Laptop,Electronics,2,29339.23,58678.46,Tanta,credit card
+ORD0111,2025-05-21,Backpack,Accessories,5,610.66,3053.30,Tanta,Mobile Wallet
+ORD0112,2025-12-03,Headphones,Electronics,3,1399.09,4197.27,Alexandria,Mobile Wallet
+ORD0113,2025-08-31,Desk,Furniture,1,6844.95,6844.95,Alexandria,Bank Transfer
+ORD0114,2025-03-24,Backpack,Accessories,1,898.00,898.00,Mansoura,Mobile Wallet
+ORD0115,2025-01-30,Laptop,Electronics,2,27090.60,54181.20,Mansoura,Mobile Wallet
+ORD0116,2025-11-23,Smartphone,Electronics,5,15900.50,79502.50,Alexandria,Mobile Wallet
+ORD0117,2025-01-17,Notebook,Stationery,3,77.09,231.27,Giza,Cash
+ORD0118,2025-01-17,Water Bottle,Accessories,1,283.07,283.07,Mansoura,Mobile Wallet
+ORD0119,2025-05-16,Office Chair,Furniture,5,4183.33,20916.65,Alexandria,Mobile Wallet
+ORD0120,2025-11-20,Laptop,Electronics,1,21601.73,21601.73,Alexandria,Cash
+ORD0121,2025-12-12,Office Chair,Furniture,5,4838.57,24292.85,Mansoura,Cash
+ORD0122,2025-11-01,Notebook,Stationery,1,71.10,71.10,Alexandria,Cash
+ORD0123,2025-05-12,Office Chair,Furniture,3,3698.09,11094.27,Tanta,Credit Card
+ORD0124,2025-05-15,Laptop,Electronics,3,23907.75,71723.25,Aswan,Mobile Wallet
+ORD0125,2025-11-12,Backpack,Accessories,5,959.41,4797.05,Giza,Mobile Wallet
+ORD0126,2025-03-27,Laptop,Electronics,5,27658.00,138290.00,Mansoura,Mobile Wallet
+ORD0127,2025-04-14,Smartphone,Electronics,2,8014.03,16028.06,Giza,Credit Card
+ORD0128,2025-09-10,Notebook,Stationery,5,93.06,465.30,Cairo,Cash
+ORD0129,2025-12-26,Backpack,Accessories,5,824.70,4123.50,Aswan,Credit Card
+ORD0130,2025-12-22,Smartphone,Electronics,3,12411.37,37234.11,Tanta,Cash
+ORD0131,2025-01-16,Backpack,Accessories,4,557.04,2228.16,Cairo,Cash
+ORD0132,2025-04-09,Desk,Furniture,3,5258.92,15776.76,Giza,Credit Card
+ORD0133,2025-12-07,Backpack,Accessories,1,1222.71,1222.71,Giza,Credit Card
+ORD0134,2025-12-07,Desk,Furniture,2,4129.74,8259.48,Giza,Mobile Wallet
+ORD0135,2025-06-03,Smartphone,Electronics,1,13900.24,13900.24,Aswan,Bank Transfer
+ORD0136,2025-09-20,Backpack,Accessories,3,965.78,2897.34,Aswan,Credit Card
+ORD0137,2025-07-18,Office Chair,Furniture,3,2808.07,8424.21,Alexandria,Credit Card
+ORD0138,2025-10-05,Office Chair,Furniture,5,3285.39,16426.95,Alexandria,Credit Card
+ORD0139,2025-09-28,Desk,Furniture,1,3378.07,3378.07,Alexandria,Mobile Wallet
+ORD0140,2025-07-27,Water Bottle,Accessories,3,187.87,563.61,Alexandria,Credit Card
+ORD0141,2025-10-20,Office Chair,Furniture,1,4086.74,4086.74,Tanta,Bank Transfer
+ORD0142,2025-10-10,Notebook,Stationery,2,37.23,74.46,Mansoura,Cash
+ORD0143,2025-12-16,Office Chair,Furniture,2,2514.21,5028.42,Giza,Cash
+ORD0144,2025-12-16,Smartphone,Electronics,,11645.20,58226.00,Cairo,Credit Card
+ORD0145,2025-05-09,Headphones,Electronics,5,788.12,3940.60,Cairo,Credit Card
+ORD0146,2025-11-19,Notebook,Stationery,4,68.36,273.44,Cairo,Mobile Wallet
+ORD0147,2025-06-29,Notebook,Stationery,1,56.54,56.54,Alexandria,Credit Card
+ORD0148,2025-09-01,Office Chair,Furniture,3,2341.37,7024.11,Mansoura,Cash
+ORD0149,2025-12-07,Laptop,Electronics,2,29381.90,58763.80,Cairo,Cash
+ORD0150,2025-07-31,Smartphone,Electronics,3,12800.14,38400.42,Aswan,Credit Card
+ORD0151,2025-01-18,Notebook,Stationery,3,45.91,137.73,Cairo,Bank Transfer
+ORD0152,2025-01-13,Water Bottle,Accessories,5,255.05,1275.25,Aswan,Mobile Wallet
+ORD0153,2025-03-29,Office Chair,Furniture,2,4065.92,8131.84,Aswan,Cash
+ORD0154,2025-05-07,Backpack,Accessories,4,1173.77,4695.08,Cairo,Mobile Wallet
+ORD0155,2025-11-17,Smartphone,Electronics,2,7274.61,14549.22,Cairo,Credit Card
+ORD0156,2025-06-17,Smartphone,Electronics,3,14130.45,42391.35,Tanta,Cash
+ORD0157,2025-03-07,Laptop,Electronics,4,26413.82,105655.28,Giza,Credit Card
+ORD0158,2025-12-18,Backpack,Accessories,1,888.87,888.87,Alexandria,Credit Card
+ORD0159,2025-10-20,Notebook,Stationery,2,45.95,91.90,Mansoura,Credit Card
+ORD0160,2025-03-10,Office Chair,Furniture,2,3467.66,6935.32,Mansoura,Bank Transfer
+ORD0161,2025-12-22,Water Bottle,Accessories,4,107.08,428.32,Cairo,Bank Transfer
+ORD0162,2025-05-19,Headphones,Electronics,5,1860.18,9300.90,Alexandria,Cash
+ORD0163,2025-09-22,Laptop,Electronics,2,27742.45,55484.90,Cairo,Bank Transfer
+ORD0164,2025-03-23,Headphones,Electronics,2,2208.73,4417.46,Alexandria,Mobile Wallet
+ORD0165,2025-05-14,Laptop,Electronics,3,23418.71,70256.13,Cairo,Mobile Wallet
+ORD0166,2025-09-24,Water Bottle,Accessories,3,227.21,681.63,Aswan,Credit Card
+ORD0167,2025-09-24,Smartphone, electronics ,1,13387.73,13387.73,Alexandria,Mobile Wallet
+ORD0168,2025-01-30,Water Bottle,Accessories,4,191.56,766.24,Giza,Bank Transfer
+ORD0169,2025-02-12,Laptop,Electronics,4,21695.09,86780.36,Alexandria,Bank Transfer
+ORD0170,2025-10-01,Headphones,Electronics,3,619.60,1858.80,Mansoura,Credit Card
+ORD0171,2025-05-13,Smartphone,Electronics,5,12776.04,63880.20,Alexandria,Cash
+ORD0172,2025-11-27,Notebook,Stationery,3,89.63,268.89,Tanta,Cash
+ORD0173,2025-06-02,Desk,Furniture,4,4229.71,16918.84,Cairo,Credit Card
+ORD0174,2025-07-14,Desk,Furniture,5,3499.03,17495.15,Tanta,Mobile Wallet
+ORD0175,2025-02-12,Headphones,Electronics,2,1136.33,2272.66,Cairo,Mobile Wallet
+ORD0176,2025-05-30,Headphones,Electronics,2,1179.82,2359.64,Mansoura,Credit Card
+ORD0177,2025-12-14,Office Chair,Furniture,4,4082.38,16329.52,Cairo,Bank Transfer
+ORD0178,2025-10-11,Laptop,Electronics,4,24455.96,97823.84,Alexandria,Bank Transfer
+ORD0179,2025-06-02,Water Bottle,Accessories,2,288.63,577.26,Mansoura,Mobile Wallet
+ORD0180,2025-11-27,Laptop,Electronics,3,21479.40,64438.20,Aswan,Cash
+ORD0181,2025-07-28,Smartphone,Electronics,4,11784.41,47137.64,Alexandria,Credit Card
+ORD0182,2025-08-10,Desk,Furniture,4,6330.24,25320.96,Giza,Credit Card
+ORD0183,2025-06-17,Backpack,Accessories,2,1021.61,2043.22,Giza,Credit Card
+ORD0184,2025-12-18,Water Bottle,Accessories,2,95.69,191.38,Alexandria,Credit Card
+ORD0185,2025-06-18,Desk,Furniture,3,6449.24,19347.72,Giza,Bank Transfer
+ORD0186,2025-08-19,Laptop,Electronics,2,26051.50,52103.00,Alexandria,Credit Card
+ORD0187,2025-08-11,Office Chair,Furniture,5,2969.10,14845.50,Giza,Cash
+ORD0188,2025-06-05,Desk,Furniture,4,6430.30,25721.20,Cairo,Bank Transfer
+ORD0188,2025-07-02,Headphones,Electronics,3,953.61,2860.83,Giza,Cash
+ORD0190,2025-05-29,Desk,Furniture,5,5484.13,27420.65,Aswan,Credit Card
+ORD0191,2025-11-20,Backpack,Accessories,4,1288.23,5152.92,Alexandria,Cash
+ORD0192,2025-12-23,Notebook,Stationery,1,26.19,26.19,Giza,Bank Transfer
+ORD0193,2025-05-29,Smartphone,Electronics,2,11983.75,23967.50,Tanta,Bank Transfer
+ORD0194,2025-02-04,Water Bottle,Accessories,4,111.20,444.80,Giza,Cash
+ORD0195,2025-07-30,Smartphone,Electronics,1,15790.45,15790.45,Mansoura,Cash
+ORD0196,2025-11-09,Backpack,Accessories,3,840.85,2522.55,Tanta,Mobile Wallet
+ORD0197,2025-12-07,Desk,Furniture,4,6745.34,26981.36,Alexandria,Mobile Wallet
+ORD0198,2025-02-22,Backpack,Accessories,4,628.51,2514.04,Cairo,Mobile Wallet
+ORD0199,2025-10-02,Laptop,Electronics,2,24525.77,49051.54,Cairo,Bank Transfer
+ORD0200,2025-09-23,Water Bottle,Accessories,1,260.22,260.22,Giza,Credit Card
+ORD0201,2025-10-31,Notebook,Stationery,5,44.48,222.40,Alexandria,Credit Card
+ORD0202,2025-06-17,Water Bottle,Accessories,4,301.15,1204.60,Mansoura,Credit Card
+ORD0203,2025-10-04,Desk,Furniture,1,6885.73,6885.73,Cairo,Bank Transfer
+ORD0204,2025-05-20,Water Bottle,Accessories,5,270.12,1350.60,Alexandria,Bank Transfer
+ORD0205,2025-06-12,Office Chair,Furniture,4,2742.36,10969.44,Cairo,Bank Transfer
+ORD0206,10-01-2025,Smartphone,Electronics,2,15861.80,31723.60,Giza,Credit Card
+ORD0207,2025-10-30,Desk,Furniture,5,4890.05,24450.25,Tanta,Mobile Wallet
+ORD0208,2025-07-22,Smartphone,Electronics,5,17545.10,87725.50,Cairo,Bank Transfer
+ORD0209,2025-12-18,Laptop,Electronics,5,27997.71,139988.55,Cairo,Bank Transfer
+ORD0210,2025-11-23,Laptop,Electronics,3,30743.83,92231.49,Mansoura,Credit Card
+ORD0211,2025-06-04,Laptop,Electronics,2,26969.79,53939.58,Cairo,Bank Transfer
+ORD0212,2025-11-18,Water Bottle,Accessories,4,237.67,950.68,Cairo,Bank Transfer
+ORD0213,2025-02-02,Backpack,Accessories,4,1112.41,4449.64,Alexandria,Credit Card
+ORD0214,2025-12-13,Office Chair,Furniture,1,3405.45,3405.45,Tanta,Mobile Wallet
+ORD0215,2025-10-25,Notebook,Stationery,4,92.51,370.04,Tanta,Bank Transfer
+ORD0216,2025-11-15,Desk,Furniture,1,2753.13,2753.13,Mansoura,Cash
+ORD0217,2025-02-08,Desk,Furniture,2,3489.79,6979.58,Giza,Cash
+ORD0218,2025-09-02,Smartphone,Electronics,1,13180.69,13180.69,Mansoura,Cash
+ORD0219,2025-03-25,Backpack,Accessories,3,1344.34,4033.02,Alexandria,Mobile Wallet
+ORD0220,2025-04-16,Laptop,Electronics,1,25635.08,25635.08,Cairo,Cash
+ORD0221,2025-08-17,Headphones,Electronics,1,2367.56,2367.56,Giza,Credit Card
+ORD0222,2025-01-09,Backpack,Accessories,4,745.28,2981.12,Cairo,Cash
+ORD0223,2025-11-10,Backpack,Accessories,5,1071.21,5356.05,Aswan,Cash
+ORD0224,2025-11-21,Notebook,Stationery,5,47.87,239.35,Giza,Credit Card
+ORD0225,2025-02-17,Water Bottle,Accessories,4,320.00,1280.00,Mansoura,Credit Card
+ORD0226,2025-03-11,Backpack,Accessories,1,854.41,854.41,Giza,Mobile Wallet
+ORD0227,2025-05-16,Office Chair,Furniture,1,4172.72,4172.72,Alexandria,Cash
+ORD0228,2025-02-08,Laptop,Electronics,4,25397.09,101588.36,Giza,Mobile Wallet
+ORD0229,2025-03-30,Notebook,Stationery,4,55.33,221.32,Aswan,Cash
+ORD0230,2025-05-05,Laptop,Electronics,5,26964.39,134821.95,Tanta,Cash
+ORD0231,2025-12-26,Headphones,Electronics,2,1423.73,2847.46,Giza,Mobile Wallet
+ORD0232,2025-06-24,Water Bottle,Accessories,2,247.55,495.10,Giza,Bank Transfer
+ORD0233,2025-09-30,Office Chair,Furniture,3,4964.98,14894.94,Alexandria,Bank Transfer
+ORD0234,2025-04-08,Backpack,Accessories,4,1053.51,4214.04,Aswan,Credit Card
+ORD0235,2025-07-18,Notebook,Stationery,5,27.06,135.30,Aswan,Bank Transfer
+ORD0236,2025-09-28,Desk,Furniture,1,3508.93,3508.93,Giza,Cash
+ORD0237,2025-08-26,Notebook,Stationery,5,66.30,331.50,Tanta,Bank Transfer
+ORD0238,2025-03-28,Office Chair,Furniture,2,4695.11,9390.22,Mansoura,Mobile Wallet
+ORD0239,2025-08-12,Backpack,Accessories,4,1146.80,4587.20,Alexandria,Mobile Wallet
+ORD0240,2025-10-26,Laptop,Electronics,5,23572.35,117861.75,Giza,Mobile Wallet
+ORD0241,2025-03-13,Notebook,Stationery,5,43.70,218.50,Mansoura,Mobile Wallet
+ORD0242,2025-12-04,Backpack,Accessories,3,1247.93,3743.79,Giza,Bank Transfer
+ORD0243,2025-08-12,Laptop,Electronics,5,20151.57,100757.85,Giza,Credit Card
+ORD0244,2025-02-01,Headphones,Electronics,5,1801.91,9009.55,Mansoura,Cash
+ORD0245,2025-12-10,Notebook,Stationery,3,81.64,244.92,ALEXANDRIA,Mobile Wallet
+ORD0246,2025-07-23,Backpack,Accessories,3,890.96,2672.88,Aswan,Credit Card
+ORD0247,2025-05-25,Headphones,Electronics,1,2323.64,2323.64,Mansoura,Credit Card
+ORD0248,2025-07-14,Water Bottle,Accessories,4,276.27,1105.08,Cairo,Cash
+ORD0249,2025-05-19,Headphones,Electronics,5,2390.18,11950.90,Tanta,Cash
+ORD0250,2025-02-16,Headphones,Electronics,4,2052.54,8210.16,Mansoura,Mobile Wallet
+ORD0251,2025-12-24,Headphones,Electronics,3,1420.27,4260.81,Cairo,Mobile Wallet
+ORD0252,2025-12-07,Desk,Furniture,1,4134.77,4134.77,Giza,Mobile Wallet
+ORD0253,2025-04-22,Water Bottle,Accessories,3,339.31,1017.93,Giza,Credit Card
+ORD0254,2025-03-22,Notebook,Stationery,1,83.35,83.35,Aswan,Mobile Wallet
+ORD0255,2025-12-04,Office Chair,Furniture,2,5351.97,10703.94,Alexandria,Cash
+ORD0256,2025-09-23,Notebook,Stationery,2,72.14,144.28,Alexandria,Cash
+ORD0257,2025-12-04,Notebook,Stationery,2,71.56,143.12,Mansoura,Bank Transfer
+ORD0258,2025-05-07,Notebook,Stationery,5,47.44,237.20,Cairo,Cash
+ORD0259,2025-02-25,Office Chair,Furniture,4,2786.70,11146.80,Cairo,Mobile Wallet
+ORD0260,2025-05-22,Smartphone,Electronics,2,11774.01,23548.02,Cairo,Credit Card
+ORD0261,2025-03-21,Notebook,Stationery,3,26.66,79.98,Giza,Cash
+ORD0262,2025-09-07,Notebook,Stationery,2,97.80,195.60,Tanta,Cash
+ORD0263,2025-08-28,Laptop,Electronics,5,22836.99,114184.95,Tanta,Bank Transfer
+ORD0264,2025-10-09,Backpack,Accessories,1,422.01,422.01,Alexandria,Credit Card
+ORD0265,2025-10-26,Office Chair,Furniture,5,4197.92,20989.60,Tanta,Cash
+ORD0266,2025-04-09,Water Bottle,Accessories,4,337.20,1348.80,Aswan,Cash
+ORD0267,2025-02-25,Smartphone,Electronics,5,7159.33,35796.65,Aswan,Mobile Wallet
+ORD0268,2025-11-07,Backpack,Accessories,3,858.73,2576.19,Tanta,Bank Transfer
+ORD0269,2025-12-07,Headphones,Electronics,3,2194.98,6584.94,Tanta,Cash
+ORD0270,2025-12-25,Backpack,Accessories,4,556.76,2227.04,Cairo,Credit Card
+ORD0271,2025-07-03,Water Bottle,Accessories,1,262.33,262.33,Aswan,Bank Transfer
+ORD0272,2025-09-27,Laptop,Electronics,2,25879.36,51758.72,Aswan,Cash
+ORD0273,2025-02-12,Headphones,Electronics,3,580.31,1740.93,Aswan,Cash
+ORD0274,2025-10-27,Headphones,Electronics,4,2358.54,9434.16,Aswan,Cash
+ORD0275,2025-04-27,Headphones,Electronics,4,1752.28,7009.12,Alexandria,Cash
+ORD0276,2025-05-26,Notebook,Stationery,3,98.70,296.10,Aswan,Bank Transfer
+ORD0277,2025-01-08,Water Bottle,Accessories,2,222.19,444.38,Alexandria,Cash
+ORD0278,2025-02-13,Water Bottle,Accessories,2,,522.58,Mansoura,Bank Transfer
+ORD0279,2025-01-21,Backpack,Accessories,2,911.34,1822.68,Tanta,Bank Transfer
+ORD0280,2025-12-28,Headphones,Electronics,1,1622.47,1622.47,Giza,Credit Card
+ORD0281,2025-07-18,Backpack,Accessories,2,521.59,1043.18,Aswan,Credit Card
+ORD0282,2025-08-08,Smartphone,Electronics,4,9296.44,37185.76,Cairo,Bank Transfer
+ORD0283,2025-11-11,Desk,Furniture,2,2571.63,5143.26,Alexandria,Bank Transfer
+ORD0284,2025-03-06,Headphones,Electronics,1,2188.47,2188.47,Cairo,Cash
+ORD0285,2025-11-15,Office Chair,Furniture,1,4690.75,4690.75,Aswan,Credit Card
+ORD0286,2025-01-28,Smartphone,Electronics,1,7532.28,7532.28,Giza,Cash
+ORD0287,2025-08-23,Laptop,Electronics,3,21425.27,64275.81,Giza,Credit Card
+ORD0288,2025-01-17,Office Chair,Furniture,5,3593.51,17967.55,Alexandria,Credit Card
+ORD0289,2025-03-02,Headphones,Electronics,4,1443.81,5775.24,Alexandria,Bank Transfer
+ORD0290,2025-04-27,Office Chair,Furniture,1,4793.23,4793.23,Aswan,Bank Transfer
+ORD0291,2025-12-29,Smartphone,Electronics,4,7163.26,28653.04,Tanta,Bank Transfer
+ORD0292,2025-12-20,Desk,Furniture,1,3776.20,3776.20,Aswan,Credit Card
+ORD0293,2025-09-26,Water Bottle,Accessories,3,337.19,1011.57,Mansoura,Bank Transfer
+ORD0294,2025-06-17,Water Bottle,Accessories,5,112.54,562.70,Cairo,Bank Transfer
+ORD0295,2025-04-06,Backpack,Accessories,1,775.54,775.54 EGP,Cairo,Mobile Wallet
+ORD0296,2025-11-10,Laptop,Electronics,4,20092.63,80370.52,Giza,Cash
+ORD0297,2025-11-30,Headphones,Electronics,3,1257.25,3771.75,Mansoura,Bank Transfer
+ORD0298,2025-02-20,Smartphone,Electronics,5,15626.28,78131.40,Giza,Bank Transfer
+ORD0299,2025-05-09,Laptop,Electronics,1,25354.63,25354.63,Mansoura,Bank Transfer
+ORD0300,2025-01-16,Smartphone,Electronics,3,8962.52,26887.56,Aswan,Bank Transfer
+ORD0301,2025-09-30,Headphones,Electronics,3,2312.03,6936.09,Aswan,Bank Transfer
+ORD0302,2025-06-18,Backpack,Accessories,2,546.39,1092.78,Giza,Credit Card
+ORD0303,2025-06-06,Laptop,Electronics,2,21748.98,43497.96,Aswan,Mobile Wallet
+ORD0304,2025-05-21,Headphones,Electronics,1,2350.83,2350.83,Alexandria,Credit Card
+ORD0305,2025-07-14,Smartphone,Electronics,2,15114.72,30229.44,Alexandria,Bank Transfer
+ORD0306,2025-12-27,Notebook,Stationery,3,31.93,95.79,Alexandria,Mobile Wallet
+ORD0307,2025-12-17,Desk,Furniture,4,5657.28,22629.12,Giza,Credit Card
+ORD0308,2025-05-25,Office Chair,Furniture,3,2106.24,6318.72,Cairo,Mobile Wallet
+ORD0309,2025-12-20,Laptop,Electronics,2,28221.91,56443.82,Giza,Mobile Wallet
+ORD0310,2025-01-23,Laptop,Electronics,1,30532.69,30532.69,Tanta,Cash
+ORD0311,2025-01-15,Office Chair,Furniture,1,4551.72,4551.72,Aswan,Cash
+ORD0312,2025-05-01,Headphones,Electronics,5,2478.25,12391.25,Mansoura,Credit Card
+ORD0313,2025-05-08,Laptop,Electronics,5,18915.52,94577.60,Giza,Mobile Wallet
+ORD0314,2025-02-26,Backpack,Accessories,1,449.81,449.81,Aswan,Credit Card
+ORD0315,2025-09-29,Laptop,Electronics,3,31217.97,93653.91,Tanta,Credit Card
+ORD0316,2025-04-06,Backpack,Accessories,2,1194.78,2389.56,Aswan,Credit Card
+ORD0317,2025-07-14,Office Chair,Furniture,1,3780.97,3780.97,Mansoura,Mobile Wallet
+ORD0318,2025-10-26,Smartphone,Electronics,1,16983.94,16983.94,Alexandria,Credit Card
+ORD0319,2025-02-15,Water Bottle,Accessories,4,93.70,374.80,Alexandria,Bank Transfer
+ORD0320,2025-01-02,Desk,Furniture,1,4942.14,4942.14,Cairo,Mobile Wallet
+ORD0321,2025-03-03,Headphones,Electronics,2,784.62,1569.24,Cairo,Mobile Wallet
+ORD0322,2025-03-20,Office Chair,Furniture,1,1997.49,1997.49,Giza,Bank Transfer
+ORD0323,2025-11-24,Desk,Furniture,1,2671.92,2671.92,Giza,Mobile Wallet
+ORD0324,2025-05-21,Notebook,Stationery,3,73.12,219.36,Alexandria,Credit Card
+ORD0325,2025-05-05,Backpack,Accessories,3,722.17,2166.51,Giza,Credit Card
+ORD0326,2025-05-17,Backpack,Accessories,1,895.48,895.48,Tanta,Cash
+ORD0327,2025-09-14,Headphones,Electronics,5,1474.04,7370.20,Alexandria,Bank Transfer
+ORD0328,2025-12-14,Smartphone,Electronics,1,9007.11,9007.11,Aswan,Cash
+ORD0329,2025-02-25,Desk,Furniture,3,5643.43,16930.29,Aswan,Cash
+ORD0330,2025-04-13,Office Chair,Furniture,1,4135.85,4135.85,Mansoura,Bank Transfer
+ORD0331,2025-01-13,Headphones,Electronics,3,2093.17,6279.51,Alexandria,Bank Transfer
+ORD0332,2025-01-24,Headphones,Electronics,2,1603.91,3207.82,Giza,Cash
+ORD0333,2025-03-24,Notebook,Stationery,1,44.92,44.92,Mansoura,Credit Card
+ORD0334,2025-11-10,SMARTPHONE,Furniture,1,5360.99,5360.99,Cairo,Mobile Wallet
+ORD0335,2025-07-25,Smartphone,Electronics,4,8999.88,35999.52,Aswan,Cash
+ORD0336,2025-10-11,Smartphone,Electronics,3,17329.23,51987.69,Tanta,Credit Card
+ORD0337,2025-11-02,Desk,Furniture,2,2758.44,5516.88,Giza,Bank Transfer
+ORD0338,2025-08-10,Desk,Furniture,1,4748.77,4748.77,Tanta,Bank Transfer
+ORD0339,2025-12-05,Office Chair,Furniture,2,2258.71,4517.42,Tanta,Mobile Wallet
+ORD0340,2025-02-21,Backpack,Accessories,4,871.90,3487.60,Aswan,Mobile Wallet
+ORD0341,2025-10-26,Desk,Furniture,5,4382.11,21910.55,Mansoura,Mobile Wallet
+ORD0342,2025-06-11,Notebook,Stationery,4,63.35,253.40,Aswan,Credit Card
+ORD0343,2025-03-24,Notebook,Stationery,2,89.47,178.94,Mansoura,Mobile Wallet
+ORD0344,2025-03-16,Smartphone,Electronics,4,8713.94,34855.76,Tanta,Mobile Wallet
+ORD0345,2025-07-01,Desk,Furniture,2,4375.61,8751.22,Cairo,Bank Transfer
+ORD0346,2025-11-23,Laptop,Electronics,3,20649.09,61947.27,Alexandria,Credit Card
+ORD0347,2025-03-30,Laptop,Electronics,2,18784.61,37569.22,Alexandria,Cash
+ORD0348,2025-07-06,Office Chair,Furniture,5,4053.15,20265.75,Tanta,Bank Transfer
+ORD0349,2025-05-09,Smartphone,Electronics,3,11740.94,35222.82,Tanta,Mobile Wallet
+ORD0350,2025-06-24,Office Chair,Furniture,2,1940.72,3881.44,Mansoura,Mobile Wallet
+ORD0351,2025-10-16,Headphones,Electronics,4,2430.59,9722.36,Giza,Credit Card
+ORD0352,2025-09-29,Notebook,Stationery,5,73.37,366.85,Giza,Bank Transfer
+ORD0353,2025-08-11,Desk,Furniture,2,3483.48,6966.96,Alexandria,Mobile Wallet
+ORD0354,2025-09-25,Water Bottle,Accessories,4,225.58,902.32,Alexandria,Credit Card
+ORD0355,2025-08-13,Smartphone,Electronics,5,13001.30,65006.50,Cairo,Cash
+ORD0356,2025-03-05,Desk,Furniture,5,3940.42,19702.10,Aswan,Credit Card
+ORD0357,28-Mar-2025,Headphones,Electronics,3,2391.52,7174.56,Aswan,Cash
+ORD0358,2025-04-20,Smartphone,Electronics,1,13092.30,13092.30,Alexandria,Cash
+ORD0359,2025-07-09,Notebook,Stationery,5,69.35,346.75,Mansoura,Cash
+ORD0360,2025-07-17,Notebook,Stationery,3,84.44,253.32,Aswan,Cash
+ORD0361,2025-02-26,Notebook,Stationery,4,61.32,245.28,Aswan,Mobile Wallet
+ORD0362,2025-05-29,Office Chair,Furniture,2,3451.26,6902.52,Tanta,Mobile Wallet
+ORD0363,2025-02-10,Desk,Furniture,3,4366.67,13100.01,Alexandria,Mobile Wallet
+ORD0364,2025-12-31,Desk,Furniture,5,5565.32,27826.60,Tanta,Credit Card
+ORD0365,2025-08-20,Smartphone,Electronics,1,9380.99,9380.99,Aswan,Cash
+ORD0366,2025-06-12,Backpack,Accessories,5,587.85,2939.25,Aswan,Cash
+ORD0367,2025-02-08,Office Chair,Furniture,2,4856.36,9712.72,Alexandria,Cash
+ORD0368,2025-04-07,Notebook,Stationery,2,39.45,78.90,Giza,Bank Transfer
+ORD0369,2025-07-29,Backpack,Accessories,1,1115.05,1115.05,Giza,Cash
+ORD0370,2025-02-25,Office Chair,Furniture,3,3012.73,9038.19,Cairo,Cash
+ORD0371,2025-12-17,Water Bottle,Accessories,2,251.32,502.64,Aswan,Bank Transfer
+ORD0372,2025-10-25,Water Bottle,Accessories,1,174.88,174.88,Giza,Cash
+ORD0373,2025-10-17,Notebook,Stationery,3,39.21,117.63,Alexandria,Bank Transfer
+ORD0374,2025-10-24,Office Chair,Furniture,2,4018.94,8037.88,Alexandria,Cash
+ORD0375,2025-05-19,Headphones,Electronics,2,1711.56,3423.12,Alexandria,Bank Transfer
+ORD0376,2025-03-13,Laptop,Electronics,4,29734.72,118938.88,Tanta,Bank Transfer
+ORD0377,2025-07-27,Office Chair,Furniture,2,2675.15,5350.30,Alexandria,Mobile Wallet
+ORD0378,2025-01-07,Headphones,Electronics,1,577.69,577.69,Cairo,Cash
+ORD0379,2025-11-02,Backpack,Accessories,3,376.89,1130.67,Mansoura,Cash
+ORD0380,2025-02-13,Laptop,Electronics,1,23964.18,23964.18,Aswan,Bank Transfer
+ORD0381,2025-12-25,Water Bottle,Accessories,5,232.61,1163.05,Mansoura,Bank Transfer
+ORD0382,2025-12-07,Notebook,Stationery,4,80.78,323.12,Alexandria,Credit Card
+ORD0383,2025-02-04,Smartphone,Electronics,1,16021.78,16021.78,Mansoura,Credit Card
+ORD0384,2025-07-08,Laptop,Electronics,5,25037.69,125188.45,Mansoura,Cash
+ORD0385,2025-02-15,Water Bottle,Accessories,4,343.91,1375.64,Alexandria,Bank Transfer
+ORD0386,2025-09-13,Desk,Furniture,4,3211.77,12847.08,Mansoura,Mobile Wallet
+ORD0387,2025-10-25,Desk,Furniture,2,4148.92,8297.84,Giza,Bank Transfer
+ORD0388,2025-08-06,Desk,Furniture,1,5295.17,5295.17,Mansoura,Bank Transfer
+ORD0389,2025-05-26,Headphones,Electronics,2,2442.30,4884.60,Mansoura,Bank Transfer
+ORD0390,2025-12-18,Water Bottle,Accessories,3,177.46,532.38,Mansoura,Mobile Wallet
+ORD0391,2025-03-24,Headphones,Electronics,1,1537.15,1537.15,Tanta,Cash
+ORD0392,2025-09-21,Backpack,Accessories,2,785.03,1570.06,Giza,
+ORD0393,2025-08-28,Backpack,Accessories,1,525.90,525.90,Giza,Mobile Wallet
+ORD0394,2025-05-24,Water Bottle,Accessories,4,224.75,899.00,Mansoura,Mobile Wallet
+ORD0395,2025-10-19,Office Chair,Furniture,3,1971.81,5915.43,Tanta,Cash
+ORD0396,2025-02-26,Backpack,Accessories,1,749.22,749.22,Giza,Bank Transfer
+ORD0397,2025-06-25,Headphones,Electronics,1,2309.46,2309.46,Aswan,Bank Transfer
+ORD0398,2025-05-12,Backpack,Accessories,4,723.73,2894.92,Tanta,Bank Transfer
+ORD0399,2025-06-14,Water Bottle,Accessories,4,263.18,1052.72,Giza,Bank Transfer
+ORD0400,2025-04-18,Notebook,Stationery,5,32.90,164.50,Aswan,Mobile Wallet
+ORD0401,2025-02-14,Laptop,Electronics,4,31330.66,125322.64,Mansoura,Cash
+ORD0402,2025-04-08,Desk,Furniture,2,2660.94,5321.88,Mansoura,Cash
+ORD0402,2025-12-14,Office Chair,Furniture,1,3283.69,3283.69,Aswan,Cash
+ORD0404,2025-10-01,Water Bottle,Accessories,4,100.26,401.04,Cairo,Cash
+ORD0405,2025-06-23,Headphones,Electronics,5,1681.73,8408.65,Aswan,Mobile Wallet
+ORD0406,2025-11-08,Smartphone,Electronics,1,10797.76,10797.76,Aswan,Credit Card
+ORD0407,2025-06-20,Office Chair,Furniture,3,2659.36,7978.08,Giza,Credit Card
+ORD0408,2025-06-28,Office Chair,Furniture,2,2421.07,4842.14,Giza,Credit Card
+ORD0409,2025-03-08,Desk,Furniture,5,4202.07,21010.35,Mansoura,Cash
+ORD0410,2025-01-13,Office Chair,Furniture,5,4353.12,21765.60,Aswan,Bank Transfer
+ORD0411,2025-03-15,Desk,Furniture,1,2725.75,2725.75,Aswan,Cash
+ORD0412,2025-06-30,Notebook,Stationery,1,28.73,28.73,Giza,Mobile Wallet
+ORD0413,2025-04-30,Laptop,Electronics,1,23537.66,23537.66,Mansoura,Bank Transfer
+ORD0414,2025-09-20,Notebook,Stationery,3,49.78,149.34,Alexandria,Bank Transfer
+ORD0415,2025-11-06,Desk,Furniture,3,5333.03,15999.09,Tanta,Credit Card
+ORD0416,2025-05-03,Desk,Furniture,5,4440.60,22203.00,Aswan,Credit Card
+ORD0417,2025-02-24,Water Bottle,Accessories,3,317.63,952.89,Aswan,Credit Card
+ORD0418,2025-05-30,Headphones,Electronics,4,1592.88,6371.52,Alexandria,Credit Card
+ORD0419,2025-06-16,Headphones,Electronics,4,868.87,3475.48,Alexandria,Mobile Wallet
+ORD0420,2025-08-01,Water Bottle,Accessories,5,257.05,1285.25,Tanta,Bank Transfer
+ORD0421,2025-08-19,Smartphone,Electronics,3,10723.10,32169.30,Cairo,Credit Card
+ORD0422,2025-04-29,Desk,Furniture,4,5751.00,23004.00,Cairo,Cash
+ORD0423,2025-12-22,Office Chair,Furniture,4,4052.91,16211.64,Cairo,Mobile Wallet
+ORD0424,2025-05-27,Notebook,Stationery,5,93.63,468.15,Aswan,Cash
+ORD0425,2025-09-24,Headphones,Electronics,2,1541.67,3083.34,Alexandria,Bank Transfer
+ORD0426,2025-02-27,Water Bottle,Accessories,3,85.67,257.01,Giza,Bank Transfer
+ORD0427,2025-04-02,Notebook,Stationery,5,43.92,219.60,Tanta,Credit Card
+ORD0428,2025-02-06,Office Chair,Furniture,2,3230.01,6460.02,Giza,Mobile Wallet
+ORD0429,2025-02-13,Laptop,Electronics,1,26581.86,26581.86,Aswan,Mobile Wallet
+ORD0430,2025-03-07,Backpack,Accessories,3,627.23,1881.69,Giza,Bank Transfer
+ORD0431,2025-10-23,Office Chair,Furniture,4,4437.64,17750.56,Mansoura,Credit Card
+ORD0432,2025-11-11,Headphones,Electronics,1,939.05,939.05,Giza,Credit Card
+ORD0433,2025-05-20,Water Bottle,Accessories,5,339.95,1699.75,Cairo,Credit Card
+ORD0434,2025-01-17,Backpack,Accessories,1,938.47,938.47,Aswan,Mobile Wallet
+ORD0435,2025-01-10,Water Bottle,Accessories,3,263.03,789.09,Mansoura,Credit Card
+ORD0436,2025-12-16,Headphones,Electronics,4,1567.34,6269.36,Aswan,Mobile Wallet
+ORD0437,2025-06-06,Backpack,Accessories,3,831.70,2495.10,Aswan,Bank Transfer
+ORD0438,2025-10-16,Smartphone,Electronics,4,7745.51,30982.04,Cairo,Mobile Wallet
+ORD0439,2025-02-17,Headphones,Electronics,3,1303.29,3909.87,Giza,Credit Card
+ORD0440,2025-08-04,Smartphone,Electronics,3,14544.74,43634.22,Mansoura,Bank Transfer
+ORD0441,2025-09-23,Smartphone,Electronics,5,9468.67,47343.35,Giza,Bank Transfer
+ORD0442,2025-01-16,Water Bottle,Accessories,1,147.22,147.22,Giza,Bank Transfer
+ORD0443,2025-04-09,Laptop,Electronics,5,18389.67,91948.35,Cairo,Bank Transfer
+ORD0444,2025-06-20,Office Chair,Furniture,2,3024.56,6049.12,Tanta,Credit Card
+ORD0445,2025-05-14,Smartphone,Electronics,5,11938.35,59691.75,Alexandria,Credit Card
+ORD0446,2025-04-21,Notebook,Stationery,5,96.39,481.95,Mansoura,Bank Transfer
+ORD0447,2025-11-29,Smartphone,Electronics,2,10277.83,20555.66,Giza,Cash
+ORD0448,2025-07-28,Desk,Furniture,5,3172.01,15860.05,Cairo,Credit Card
+ORD0449,2025-03-17,Backpack,Accessories,1,763.00,763.00,Mansoura,Bank Transfer
+ORD0450,2025-07-22,Notebook,Stationery,2,36.76,73.52,Tanta,Cash
+ORD0451,2025-11-10,Desk,Furniture,1,2937.66,2937.66,Cairo,Mobile Wallet
+ORD0452,2025-05-05,Headphones,Electronics,4,1169.01,4676.04,Aswan,Cash
+ORD0453,2025-12-03,Desk,Furniture,2,5774.98,11549.96,Alexandria,Mobile Wallet
+ORD0454,2025-10-13,Backpack,Accessories,1,1314.35,1314.35,Tanta,Bank Transfer
+ORD0455,2025-10-28,Smartphone,Electronics,5,12753.43,63767.15,Aswan,Cash
+ORD0456,2025-12-07,Desk,Furniture,5,5442.78,27213.90,Aswan,Cash
+ORD0457,2025-02-18,Laptop,Electronics,2,27874.94,55749.88,Mansoura,Credit Card
+ORD0458,2025-11-04,Office Chair,Furniture,3,5467.15,16401.45,Alexandria,Mobile Wallet
+ORD0459,2025-12-29,Notebook,Stationery,5,36.81,184.05,Alexandria,Credit Card
+ORD0460,2025-09-06,Smartphone,Electronics,1,16311.30,16311.30,Mansoura,Credit Card
+ORD0461,2025-05-28,Water Bottle,Accessories,5,115.90,579.50,Cairo,Cash
+ORD0462,2025-01-02,Smartphone,Electronics,4,15954.94,63819.76,Giza,Credit Card
+ORD0463,2025-11-24,Notebook,Stationery,5,27.30,136.50,Tanta,Cash
+ORD0464,2025-11-03,Water Bottle,Accessories,5,267.18,1335.90,Giza,Credit Card
+ORD0465,2025-02-22,Backpack,Accessories,1,779.02,779.02,Giza,Mobile Wallet
+ORD0466,2025-01-29,Water Bottle,Accessories,5,92.34,461.70,Aswan,Bank Transfer
+ORD0467,2025-03-29,Office Chair,Furniture,3,5188.31,15564.93,Alexandria,Credit Card
+ORD0468,2025-05-28,Water Bottle,Accessories,4,226.51,906.04,Mansoura,Credit Card
+ORD0469,2025-01-26,Smartphone,Electronics,1,17243.66,17243.66,Alexandria,Mobile Wallet
+ORD0470,2025-01-28,Office Chair,Furniture,2,4965.12,9930.24,Mansoura,Bank Transfer
+ORD0471,2025-11-03,Notebook,Stationery,5,60.68,303.40,Alexandria,Cash
+ORD0472,2025-10-27,Desk,Furniture,2,5267.01,10534.02,Giza,Cash
+ORD0473,2025-10-15,Smartphone,Electronics,1,9180.66,9180.66,Alexandria,Bank Transfer
+ORD0474,2025-09-19,Desk,Furniture,3,3248.10,9744.30,Cairo,Credit Card
+ORD0475,2025-11-02,Office Chair,Furniture,2,3810.37,7620.74,Giza,Credit Card
+ORD0476,2025-07-18,Smartphone,Electronics,2,13595.93,27191.86,Cairo,Mobile Wallet
+ORD0477,2025-10-23,Notebook,Stationery,4,31.95,127.80,Aswan, mobile wallet 
+ORD0478,2025-01-08,Backpack,Accessories,1,733.12,733.12,Alexandria,Credit Card
+ORD0479,2025-02-24,Laptop,Electronics,4,20537.68,82150.72,Alexandria,Credit Card
+ORD0480,2025-02-14,Laptop,Electronics,2,22355.69,44711.38,Giza,Cash
+ORD0481,2025-08-15,Laptop,Electronics,3,29423.65,88270.95,Aswan,Bank Transfer
+ORD0482,2025-12-28,Smartphone,Electronics,1,10623.34,10623.34,Cairo,Cash
+ORD0483,2025-04-01,Desk,Furniture,4,6149.51,24598.04,Aswan,Credit Card
+ORD0484,2025-10-29,Smartphone,Electronics,1,12418.82,12418.82,Tanta,Credit Card
+ORD0485,2025-12-13,Office Chair,Furniture,1,2730.93,2730.93,Tanta,Cash
+ORD0486,2025-12-23,Office Chair,Furniture,3,3967.69,11903.07,Cairo,Bank Transfer
+ORD0487,2025-02-22,Smartphone,Electronics,3,12376.46,37129.38,Mansoura,Mobile Wallet
+ORD0488,2025-03-07,Water Bottle,Accessories,5,167.54,837.70,Tanta,Credit Card
+ORD0489,2025-12-29,Notebook,Stationery,5,33.29,166.45,Aswan,Bank Transfer
+ORD0490,2025-12-03,Headphones,Electronics,5,547.83,2739.15,Aswan,Bank Transfer
+ORD0491,2025-08-15,Backpack,Accessories,3,1192.88,3578.64,Cairo,Cash
+ORD0492,2025-02-10,Smartphone,Electronics,4,15193.84,60775.36,Cairo,Mobile Wallet
+ORD0493,2025-10-29,Notebook,Stationery,2,52.11,104.22,Tanta,Cash
+ORD0494,2025-01-23,Smartphone,Electronics,4,13332.60,53330.40,Giza,Mobile Wallet
+ORD0495,2025-10-02,Smartphone,Electronics,3,14745.18,44235.54,Giza,Credit Card
+ORD0496,2025-11-18,Headphones,Electronics,1,1222.04,1222.04,Aswan,Credit Card
+ORD0497,2025-04-24,Backpack,Accessories,2,931.12,1862.24,Aswan,Bank Transfer
+ORD0498,2025-06-01,Headphones,Electronics,5,1414.69,7073.45,Cairo,Bank Transfer
+ORD0499,2025-05-06,Desk,Furniture,5,4449.45,22247.25,Alexandria,Mobile Wallet
+ORD0500,2025-03-01,Notebook,Stationery,3,37.79,113.37,Giza,Credit Card
+ORD0501,2025-08-21,Water Bottle,Accessories,3,100.73,302.19,Giza,Cash
+ORD0502,2025-03-10,Office Chair,Furniture,4,5141.39,20565.56,Giza,Bank Transfer
+ORD0503,2025-08-27,Backpack,Accessories,3,685.92,2057.76,Cairo,Credit Card
+ORD0504,2025-12-31,Office Chair,Furniture,5,3035.25,15176.25,Tanta,Credit Card
+ORD0505,2025-04-18,Office Chair,Furniture,5,4348.19,21740.95,Giza,Bank Transfer
+ORD0506,2025-04-01,Headphones,Electronics,3,1445.42,4336.26,Mansoura,Credit Card
+ORD0507,2025-10-27,Laptop,Electronics,3,26636.25,79908.75,Alexandria,Bank Transfer
+ORD0508,2025-10-20,Desk,Furniture,4,3733.20,14932.80,Alexandria,Cash
+ORD0509,,Water Bottle,Accessories,5,110.06,550.30,Alexandria,Credit Card
+ORD0510,2025-01-17,Headphones,Electronics,3,2374.51,7123.53,Tanta,Bank Transfer
+ORD0511,2025-01-09,Smartphone,Electronics,1,17947.37,17947.37,Tanta,Mobile Wallet
+ORD0512,2025-06-06,Backpack,Accessories,1,873.66,873.66,Tanta,Cash
+ORD0513,2025-10-10,Smartphone,Electronics,3,15781.00,47343.00,Mansoura,Bank Transfer
+ORD0514,2025-11-07,Headphones,Electronics,2,1791.07,3582.14,Mansoura,Mobile Wallet
+ORD0515,2025-04-24,Smartphone,Electronics,5,7323.30,36616.50,Cairo,Credit Card
+ORD0516,2025-03-23,Water Bottle,Accessories,3,108.13,324.39,Giza,Credit Card
+ORD0517,2025-09-26,Office Chair,Furniture,5,3443.41,17217.05,Aswan,Bank Transfer
+ORD0518,2025-03-26,Smartphone,Electronics,1,12453.89,12453.89,Cairo,Credit Card
+ORD0519,2025-08-07,Backpack,Accessories,2,1027.64,2055.28,Giza,Credit Card
+ORD0520,2025-04-12,Smartphone,Electronics,2,16206.05,32412.10,Alexandria,Mobile Wallet
+ORD0521,2025-08-09,Laptop,Electronics,4,23833.41,95333.64,Mansoura,Bank Transfer
+ORD0522,2025-08-07,Backpack,Accessories,3,787.00,2361.00,Cairo,Bank Transfer
+ORD0523,2025-01-17,Smartphone,Electronics,1,11933.17,11933.17,Mansoura,Bank Transfer
+ORD0524,2025-01-26,Office Chair,Furniture,3,4574.83,13724.49,Aswan,Bank Transfer
+ORD0525,2025-02-21,Headphones,Electronics,2,2308.95,4617.90,Giza,Cash
+ORD0526,2025-12-11,Water Bottle,Accessories,2,272.22,544.44,Alexandria,Credit Card
+ORD0527,2025-06-15,Desk,Furniture,1,3403.65,3403.65,Aswan,Mobile Wallet
+ORD0528,2025-08-28,Water Bottle,Accessories,1,162.41,162.41,Tanta,Bank Transfer
+ORD0529,2025-10-29,Headphones,Electronics,4,2344.79,9379.16,Aswan,Cash
+ORD0530,2025-04-23,Desk,Furniture,5,3159.21,15796.05,Tanta,Bank Transfer
+ORD0531,2025-08-17,Desk,Furniture,3,4913.91,14741.73,Cairo,Bank Transfer
+ORD0532,2025-07-31,Office Chair,Furniture,3,4067.10,12201.30,Tanta,Bank Transfer
+ORD0533,2025-11-21,Smartphone,Electronics,5,15593.43,77967.15,Tanta,Mobile Wallet
+ORD0534,2025-08-17,Backpack,Accessories,1,1384.99,1384.99,Mansoura,Bank Transfer
+ORD0535,2025-10-16,Smartphone,Electronics,4,7367.93,29471.72,Giza,Credit Card
+ORD0536,2025-10-02,Backpack,Accessories,5,532.48,2662.40,Tanta,Cash
+ORD0537,2025-03-31,Notebook,Stationery,1,64.24,64.24,Alexandria,Mobile Wallet
+ORD0538,2025-01-24,Smartphone,Electronics,2,11355.10,22710.20,Aswan,Mobile Wallet
+ORD0539,2025-06-17,Desk,Furniture,1,6145.25,6145.25,Aswan,Credit Card
+ORD0540,2025-09-25,Backpack,Accessories,3,997.18,2991.54,Aswan,Mobile Wallet
+ORD0541,2025-03-09,Office Chair,Furniture,3,5418.47,16255.41,Mansoura,Cash
+ORD0542,2025-09-28,Desk,Furniture,3,6083.91,18251.73,Tanta,Mobile Wallet
+ORD0543,2025-06-03,Backpack,Accessories,5,785.68,3928.40,Mansoura,Mobile Wallet
+ORD0544,2025-02-09,Water Bottle,Accessories,3,206.73,620.19,Aswan,Credit Card
+ORD0545,2025-09-20,Backpack,Accessories,4,1235.12,4940.48,Aswan,Bank Transfer
+ORD0546,2025-08-31,Office Chair,Furniture,5,3696.36,18481.80,Alexandria,Cash
+ORD0547,2025-08-22,Headphones,Electronics,3,2461.45,7384.35,Alexandria,Credit Card
+ORD0548,2025-03-26,Headphones,Electronics,4,2470.14,9880.56,Cairo,Mobile Wallet
+ORD0549,2025-02-07,Water Bottle,Accessories,2,327.57,655.14,Alexandria,Cash
+ORD0550,2025-07-21,Smartphone,Electronics,2,8517.50,17035.00,Giza,Bank Transfer
+ORD0551,2025-08-09,Water Bottle,Accessories,1,289.53,289.53,Giza,Cash
+ORD0552,2025-09-29,Backpack,Accessories,4,816.29,3265.16,Giza,Bank Transfer
+ORD0553,2025-07-27,Headphones,Electronics,2,1955.91,3911.82,Tanta,Mobile Wallet
+ORD0554,2025-11-22,Laptop,Electronics,3,21047.97,63143.91,Aswan,Mobile Wallet
+ORD0555,2025-01-25,Desk,Furniture,5,4154.13,20770.65,Mansoura,Credit Card
+ORD0556,2025-04-24,Laptop,Electronics,2,20137.85,40275.70,Cairo,Mobile Wallet
+ORD0557,2025-08-24,Smartphone,Electronics,2,13777.96,27555.92,Tanta,Mobile Wallet
+ORD0558,2025-12-05,Water Bottle,Accessories,1,260.94,260.94,Giza,Mobile Wallet
+ORD0559,2025-07-17,Water Bottle,Accessories,5,93.12,465.60,Mansoura,Mobile Wallet
+ORD0560,2025-02-22,Laptop,Electronics,4,29723.43,118893.72,Tanta,Bank Transfer
+ORD0561,2025-08-09,Office Chair,Furniture,3,3358.59,10075.77,Mansoura,Cash
+ORD0562,2025-03-22,Laptop,Electronics,3,21261.65,63784.95,Giza,Credit Card
+ORD0563,2025-01-27,Backpack,Accessories,4,454.06,1816.24,Alexandria,Bank Transfer
+ORD0564,2025-02-01,Notebook,Stationery,2,93.92,187.84,Tanta,Mobile Wallet
+ORD0565,2025-09-09,Desk,Furniture,1,3913.39,3913.39,Mansoura,Bank Transfer
+ORD0566,2025-11-02,Office Chair,Furniture,2,4754.16,9508.32,Aswan,Mobile Wallet
+ORD0567,2025-09-24,Water Bottle,Accessories,5,313.02,1565.10,Mansoura,Mobile Wallet
+ORD0568,2025-11-18,Water Bottle,Accessories,2,176.01,352.02,Mansoura,Credit Card
+ORD0569,2025-10-23,Desk,Furniture,3,3470.60,10411.80,Cairo,Cash
+ORD0570,2025-07-20,Smartphone,Electronics,5,12376.54,61882.70,Tanta,Mobile Wallet
+ORD0571,2025-08-24,Smartphone,Electronics,5,16053.86,80269.30,Aswan,Credit Card
+ORD0572,2025-12-18,Water Bottle,Accessories,2,131.67,263.34,Mansoura,Cash
+ORD0573,2025-11-30,Water Bottle,Accessories,4,341.29,1365.16,Giza,Bank Transfer
+ORD0574,2025-04-09,Smartphone,Electronics,5,13134.78,65673.90,Tanta,Cash
+ORD0575,2025-02-24,Office Chair,Furniture,2,3989.94,7979.88,Alexandria,Credit Card
+ORD0576,2025-12-17,Office Chair,Furniture,3,2237.34,6712.02,Tanta,Bank Transfer
+ORD0577,2025-01-19,Desk,Furniture,4,2968.60,11874.40,Tanta,Mobile Wallet
+ORD0578,2025-04-30,Office Chair,Furniture,5,4111.53,20557.65,Tanta,Credit Card
+ORD0579,2025-02-21,Smartphone,Electronics,4,9281.15,37124.60,Aswan,Credit Card
+ORD0580,2025-04-19,Laptop,Electronics,3,23830.74,71492.22,Giza,Mobile Wallet
+ORD0581,2025-06-06,Water Bottle,Accessories,4,231.94,927.76,Giza,Bank Transfer
+ORD0582,2025-04-08,Backpack,furniture,2,1037.79,2075.58,Aswan,Bank Transfer
+ORD0583,2025-01-16,Water Bottle,Accessories,3,229.72,689.16,Cairo,Credit Card
+ORD0584,2025-01-26,Headphones,Electronics,2,1061.46,2122.92,Alexandria,Bank Transfer
+ORD0585,2025-10-27,Headphones,Electronics,1,1059.59,1059.59,Cairo,Mobile Wallet
+ORD0586,2025-07-20,Desk,Furniture,3,2613.69,7841.07,Tanta,Bank Transfer
+ORD0587,2025-09-02,Laptop,Electronics,3,28099.04,84297.12,Aswan,Mobile Wallet
+ORD0588,2025-01-29,Smartphone,Electronics,1,13260.95,13260.95,Tanta,Credit Card
+ORD0589,2025-08-11,Laptop,Electronics,2,26825.26,53650.52,Mansoura,Credit Card
+ORD0590,2025-01-17,Notebook,Stationery,3,48.48,145.44,Tanta,Mobile Wallet
+ORD0591,2025-04-13,Laptop,Electronics,5,26095.31,130476.55,Alexandria,Mobile Wallet
+ORD0592,2025-03-22,Backpack,Accessories,5,510.92,2554.60,Mansoura,Mobile Wallet
+ORD0593,2025-01-28,Smartphone,Electronics,3,17915.69,53747.07,Cairo,Mobile Wallet
+ORD0594,2025-07-13,Water Bottle,Accessories,4,204.89,819.56,Cairo,Mobile Wallet
+ORD0595,2025-12-14,Backpack,Accessories,4,498.90,1995.60,Giza,Credit Card
+ORD0596,2025-08-31,Notebook,Stationery,2,73.91,147.82,Cairo,Credit Card
+ORD0597,2025-12-16,Backpack,Accessories,2,1370.56,2741.12,Aswan,Mobile Wallet
+ORD0598,2025-01-28,Notebook,Stationery,4,52.25,209.00,Mansoura,Mobile Wallet
+ORD0599,2025-04-17,Backpack,Accessories,4,1385.03,5540.12,Giza,Mobile Wallet
+ORD0600,2025-06-01,Headphones,Electronics,3,1576.93,4730.79,Tanta,Mobile Wallet
+ORD0601,2025-04-28,Backpack,Accessories,4,642.30,2569.20,Giza,Cash
+ORD0602,2025-03-08,Smartphone,Electronics,4,14353.36,57413.44,Aswan,Cash
+ORD0603,2025-10-02,Smartphone,Electronics,2,11180.41,22360.82,Tanta,Credit Card
+ORD0604,2025-04-13,Headphones,Electronics,4,638.25,2553.00,Alexandria,Mobile Wallet
+ORD0605,2025-04-09,Backpack,Accessories,1,1187.67,1187.67,Tanta,Credit Card
+ORD0606,2025-11-26,Headphones,Electronics,4,969.80,3879.20,Mansoura,Bank Transfer
+ORD0607,2025-05-06,Laptop,Electronics,5,22130.08,110650.40,Cairo,Cash
+ORD0608,2025-02-13,Backpack,Accessories,2,477.41,954.82,Tanta,Credit Card
+ORD0609,2025-02-17,Notebook,Stationery,2,67.73,135.46,Tanta,Credit Card
+ORD0610,2025-06-22,Smartphone,Electronics,1,11793.90,11793.90,Mansoura,Cash
+ORD0611,2025-06-20,Smartphone,Electronics,2,12273.35,24546.70,Cairo,Mobile Wallet
+ORD0612,2025-02-26,Desk,Furniture,1,5668.47,5668.47,Alexandria,Mobile Wallet
+ORD0613,2025-05-20,Smartphone,Electronics,1,15678.17,15678.17,Tanta,Cash
+ORD0614,2025-12-16,Headphones,Electronics,4,1450.20,5800.80,Aswan,Cash
+ORD0615,2025-11-04,Laptop,Electronics,2,29447.66,58895.32,Aswan,Cash
+ORD0616,2025-05-09,Headphones,Electronics,1,789.04,789.04,Tanta,Mobile Wallet
+ORD0617,2025-12-21,Headphones,Electronics,5,1988.83,9944.15,Tanta,Bank Transfer
+ORD0617,2025-12-02,Water Bottle,Accessories,2,300.68,601.36,Mansoura,Mobile Wallet
+ORD0619,2025-05-05,Smartphone,Electronics,1,16691.80,16691.80,Mansoura,Bank Transfer
+ORD0620,2025-04-29,Backpack,Accessories,4,905.66,3622.64,Aswan,Mobile Wallet
+ORD0621,2025-06-05,Smartphone,Electronics,3,9317.50,27952.50,Tanta,Bank Transfer
+ORD0622,2025-04-06,Water Bottle,Accessories,5,245.10,1225.50,Alexandria,Mobile Wallet
+ORD0623,2025-11-24,Office Chair,Furniture,4,4120.46,16481.84,Mansoura,Bank Transfer
+ORD0624,2025-08-07,Water Bottle,Accessories,3,126.05,378.15,Cairo,Credit Card
+ORD0625,2025-09-20,Smartphone,Electronics,3,8806.36,26419.08,Tanta,Bank Transfer
+ORD0626,2025-07-08,Smartphone,Electronics,1,17472.67,17472.67,Giza,Bank Transfer
+ORD0627,2025-09-04,Smartphone,Electronics,2,8743.75,17487.50,Aswan,Bank Transfer
+ORD0628,2025-01-27,Laptop,Electronics,2,30019.00,60038.00,Giza,Mobile Wallet
+ORD0629,2025-04-08,Desk,Furniture,3,2556.19,7668.57,Tanta,Credit Card
+ORD0630,2025-11-02,Office Chair,Furniture,4,2419.83,9679.32,Tanta,Cash
+ORD0631,2025-04-21,Water Bottle,Accessories,4,167.09,668.36,Mansoura,Credit Card
+ORD0632,2025-03-19,Laptop,Electronics,5,29739.02,148695.10,Giza,Cash
+ORD0633,2025-09-04,Backpack,Accessories,5,1030.83,5154.15,Aswan,Bank Transfer
+ORD0634,2025-10-20,Office Chair,Furniture,5,2589.71,12948.55,Alexandria,Cash
+ORD0635,2025-08-24,Office Chair,Furniture,2,4879.34,9758.68,Tanta,Bank Transfer
+ORD0636,2025-11-21,Backpack,Accessories,5,613.21,3066.05,Tanta,Mobile Wallet
+ORD0637,2025-08-27,Headphones,Electronics,2,1173.84,2347.68,Alexandria,Bank Transfer
+ORD0638,2025-04-18,Headphones,Electronics,5,779.56,3897.80,Giza,Bank Transfer
+ORD0639,2025-08-26,Water Bottle,Accessories,1,288.30,288.30,Aswan,Cash
+ORD0640,2025-12-14,Backpack,Accessories,5,1322.59,6612.95,Alexandria,Cash
+ORD0641,2025-02-04,Water Bottle,Accessories,1,334.30,334.30,Aswan,Mobile Wallet
+ORD0642,2025-06-06,Headphones,Electronics,5,1856.57,9282.85,Tanta,Cash
+ORD0643,2025-01-10,Office Chair,Furniture,3,5178.54,15535.62,Mansoura,Cash
+ORD0644,2025-03-08,Laptop,Electronics,5,20816.20,104081.00,Giza,Mobile Wallet
+ORD0645,08/10/2025,Backpack,Accessories,1,733.68,733.68,Alexandria,Mobile Wallet
+ORD0646,2025-06-02,Office Chair,Furniture,1,3563.91,3563.91,Alexandria,Credit Card
+ORD0647,2025-01-19,Notebook,Stationery,1,72.61,72.61,Alexandria,Cash
+ORD0648,2025-06-26,Office Chair,Furniture,2,1844.84,3689.68,Mansoura,Bank Transfer
+ORD0649,2025-12-06,Headphones,Electronics,2,1671.25,3342.50,Mansoura,Cash
+ORD0650,2025-08-07,Smartphone,Electronics,4,13663.02,54652.08,Aswan,Bank Transfer
+ORD0651,2025-12-13,Backpack,Accessories,-2,923.16,4615.80,Mansoura,Cash
+ORD0652,2025-02-21,Notebook,Stationery,5,99.92,499.60,Alexandria,Bank Transfer
+ORD0653,2025-01-31,Desk,Furniture,3,2554.03,7662.09,Mansoura,Mobile Wallet
+ORD0654,2025-06-30,Notebook,Stationery,4,98.73,394.92,Tanta,Bank Transfer
+ORD0655,2025-03-09,Backpack,Accessories,2,1129.66,2259.32,Tanta,Cash
+ORD0656,2025-04-04,Notebook,Stationery,4,34.30,137.20,Mansoura,Credit Card
+ORD0657,2025-02-22,Desk,Furniture,2,4771.60,9543.20,Tanta,Cash
+ORD0658,2025-07-15,Notebook,Stationery,2,79.06,158.12,Giza,Bank Transfer
+ORD0659,2025-06-19,Office Chair,Furniture,4,4934.87,19739.48,Aswan,Bank Transfer
+ORD0660,2025-05-18,Smartphone,Electronics,1,11834.95,11834.95,Tanta,Cash
+ORD0661,2025-01-21,Water Bottle,Accessories,3,189.52,568.56,Alexandria,Bank Transfer
+ORD0662,2025-08-12,Office Chair,Furniture,3,2775.25,8325.75,Aswan,Mobile Wallet
+ORD0663,2025-03-26,Laptop,Electronics,1,26185.21,26185.21,Alexandria,Bank Transfer
+ORD0664,2025-03-25,Headphones,Electronics,2,1309.80,2619.60,Mansoura,Credit Card
+ORD0665,2025-03-02,Laptop,Electronics,3,27707.96,83123.88,Giza,Bank Transfer
+ORD0666,2025-12-24,Notebook,Stationery,2,29.95,59.90,Tanta,Cash
+ORD0667,2025-10-23,Backpack,Accessories,2,1167.65,2335.30,Giza,Credit Card
+ORD0668,2025-06-17,Notebook,Stationery,3,54.93,164.79,Alexandria,Mobile Wallet
+ORD0669,2025-11-29,Headphones,Electronics,2,2001.65,4003.30,Cairo,Cash
+ORD0670,2025-06-09,Laptop,Electronics,4,31355.51,125422.04,Giza,Credit Card
+ORD0671,2025-01-23,Notebook,Stationery,1,85.02,85.02,Aswan,Credit Card
+ORD0672,2025-11-29,Notebook,Stationery,2,36.16,72.32,Aswan,Mobile Wallet
+ORD0673,2025-01-02,Desk,Furniture,2,3032.58,6065.16,Aswan,Credit Card
+ORD0674,2025-02-02,Backpack,Accessories,1,1080.68,1080.68,Giza,Cash
+ORD0675,2025-04-23,Office Chair,Furniture,3,3417.75,10253.25,Cairo,Cash
+ORD0676,2025-09-16,Backpack,Accessories,5,532.96,2664.80,Alexandria,Mobile Wallet
+ORD0677,2025-10-07,Headphones,Electronics,5,1489.41,7447.05,Giza,Bank Transfer
+ORD0678,2025-07-29,Headphones,Electronics,5,1044.65,5223.25,Aswan,Cash
+ORD0679,2025-07-18,Headphones,Electronics,1,1068.64,1068.64,Aswan,Bank Transfer
+ORD0680,2025-03-11,Office Chair,Furniture,3,5099.57,15298.71,Cairo,Mobile Wallet
+ORD0681,2025-09-05,Water Bottle,Accessories,4,335.05,1340.20,Tanta,Credit Card
+ORD0682,2025-10-15,Laptop,Electronics,4,21012.84,84051.36,Tanta,Bank Transfer
+ORD0683,2025-01-29,Backpack,Accessories,1,1348.73,1348.73,Tanta,Mobile Wallet
+ORD0684,2025-03-12,Desk,Furniture,1,6667.65,6667.65,Aswan,Bank Transfer
+ORD0685,2025-10-05,Laptop,Electronics,5,22367.52,111837.60,Alexandria,Bank Transfer
+ORD0686,2025-11-08,Headphones,Electronics,5,1581.27,7906.35,Cairo,Credit Card
+ORD0687,2025-06-09,Backpack,Accessories,2,376.18,752.36,Alexandria,Cash
+ORD0688,2025-01-31,Office Chair,Furniture,4,5383.28,21533.12,Giza,Credit Card
+ORD0689,2025-01-09,Backpack,Accessories,1,925.15,925.15,Cairo,Credit Card
+ORD0690,2025-06-25,Laptop,Electronics,4,24243.02,96972.08,Mansoura,Credit Card
+ORD0691,2025-05-06,Notebook,Stationery,2,77.58,155.16,Aswan,Credit Card
+ORD0692,2025-07-11,Notebook,Stationery,5,26.64,133.20,Aswan,Credit Card
+ORD0693,2025-06-07,Backpack,Accessories,5,831.20,4156.00,Alexandria,Cash
+ORD0694,2025-01-31,Headphones,Electronics,2,964.87,1929.74,Alexandria,Credit Card
+ORD0695,2025-04-21,Headphones,Electronics,2,1953.06,3906.12,Alexandria,Cash
+ORD0696,2025-02-13,Headphones,Electronics,1,1543.11,1543.11,Alexandria,Credit Card
+ORD0697,2025-03-23,Water Bottle,Accessories,2,110.70,221.40,Aswan,Credit Card
+ORD0698,2025-02-21,Backpack,Accessories,4,494.15,1976.60,Alexandria,Cash
+ORD0699,2025-07-03,Laptop,Electronics,2,18446.35,36892.70,Aswan,Mobile Wallet
+ORD0700,2025-01-21,Headphones,Electronics,1,2356.42,2356.42,Mansoura,Cash
+ORD0701,2025-06-03,Office Chair,Furniture,1,5467.62,5467.62,Mansoura,Cash
+ORD0702,2025-10-04,Water Bottle,Accessories,3,156.37,469.11,Mansoura,Cash
+ORD0703,2025-07-30,Laptop,Electronics,2,23958.80,47917.60,gIzA,Mobile Wallet
+ORD0704,2025-07-04,Water Bottle,Accessories,5,152.63,763.15,Mansoura,Mobile Wallet
+ORD0705,2025-08-31,Water Bottle,Accessories,5,309.49,1547.45,Cairo,Mobile Wallet
+ORD0706,2025-07-30,Desk,Furniture,2,3149.78,6299.56,Cairo,Bank Transfer
+ORD0707,2025-07-02,Notebook,Stationery,3,64.23,192.69,Giza,Mobile Wallet
+ORD0708,2025-10-22,Water Bottle,Accessories,1,263.52,263.52,Giza,Credit Card
+ORD0709,2025-08-14,Backpack,Accessories,2,1191.48,2382.96,Alexandria,Cash
+ORD0710,2025-10-11,Laptop,Electronics,4,25681.35,102725.40,Cairo,Bank Transfer
+ORD0711,2025-03-17,Laptop,Electronics,1,21968.30,21968.30,Alexandria,Credit Card
+ORD0712,2025-09-16,Desk,Furniture,5,5211.13,26055.65,Tanta,Cash
+ORD0713,2025-12-09,Backpack,Accessories,1,1278.67,1278.67,Aswan,Credit Card
+ORD0714,2025-05-30,Water Bottle,Accessories,3,135.99,407.97,Aswan,Cash
+ORD0715,2025-11-10,Backpack,Accessories,2,866.78,1733.56,Alexandria,Cash
+ORD0716,2025-06-06,Desk,Furniture,1,6906.48,6906.48,Giza,Cash
+ORD0717,2025-11-06,Smartphone,Electronics,3,14281.54,42844.62,Cairo,Bank Transfer
+ORD0718,2025-01-13,Office Chair,Furniture,4,3942.24,15768.96,Tanta,Credit Card
+ORD0719,2025-06-26,Office Chair,Furniture,1,4385.80,4385.80,Aswan,Cash
+ORD0720,2025-11-05,Smartphone,Electronics,2,10431.55,20863.10,Alexandria,Bank Transfer
+ORD0721,2025-11-10,Smartphone,Electronics,4,9954.38,39817.52,Mansoura,Mobile Wallet
+ORD0722,2025-06-22,Headphones,Electronics,3,1623.96,4871.88,Alexandria,Credit Card
+ORD0723,2025-12-24,Smartphone,Electronics,3,16285.38,48856.14,Giza,Cash
+ORD0724,2025-11-17,Backpack,Accessories,2,1245.39,2490.78,Mansoura,Credit Card
+ORD0725,2025-04-22,Backpack,Accessories,4,833.47,3333.88,Alexandria,Credit Card
+ORD0726,2025-12-13,Notebook,Stationery,3,52.57,157.71,Cairo,Credit Card
+ORD0727,2025-07-25,Headphones,Electronics,4,2183.46,8733.84,Giza,Bank Transfer
+ORD0728,2025-04-17,Office Chair,Furniture,3,2674.85,8024.55,Cairo,Cash
+ORD0729,2025-07-07,Notebook,Stationery,4,98.60,394.40,Cairo,Cash
+ORD0730,2025-08-31,Laptop,,2,21096.77,42193.54,Giza,Credit Card
+ORD0731,2025-02-20,Office Chair,Furniture,3,2843.04,8529.12,Tanta,Mobile Wallet
+ORD0732,2025-07-06,Backpack,Accessories,3,1214.73,3644.19,Cairo,Bank Transfer
+ORD0733,2025-08-22,Laptop,Electronics,1,31347.02,31347.02,Giza,Bank Transfer
+ORD0734,2025-05-13,Notebook,Stationery,2,58.46,116.92,Giza,Bank Transfer
+ORD0735,2025-11-28,Water Bottle,Accessories,4,139.30,557.20,Cairo,Cash
+ORD0736,2025-11-20,Laptop,Electronics,5,25170.80,125854.00,Alexandria,Bank Transfer
+ORD0737,2025-11-30,Office Chair,Furniture,2,5164.98,10329.96,Mansoura,Bank Transfer
+ORD0738,2025-05-17,Backpack,Accessories,2,915.73,1831.46,Cairo,Credit Card
+ORD0739,2025-09-03,Water Bottle,Accessories,1,255.01,255.01,Tanta,Credit Card
+ORD0740,2025-06-01,Backpack,Accessories,3,532.00,1596.00,Tanta,Bank Transfer
+ORD0741,2025-11-11,Backpack,Accessories,2,415.57,831.14,Giza,Mobile Wallet
+ORD0742,2025-12-23,Backpack,Accessories,3,586.66,1759.98,Tanta,Credit Card
+ORD0743,2025-03-20,Office Chair,Furniture,4,4014.74,16058.96,Giza,Bank Transfer
+ORD0744,2025-04-12,Headphones,Electronics,3,1395.27,4185.81,Tanta,Bank Transfer
+ORD0745,2025-05-27,Notebook,Stationery,4,38.20,152.80,Cairo,Mobile Wallet
+ORD0746,2025-01-15,Desk,Furniture,4,3957.56,15830.24,Mansoura,Credit Card
+ORD0747,2025-09-04,Office Chair,Furniture,4,3951.44,15805.76,Tanta,Cash
+ORD0748,2025-07-28,Backpack,Accessories,3,852.18,2556.54,Cairo,Cash
+ORD0749,2025-11-23,Headphones,Electronics,1,1344.32,1344.32,Giza,Mobile Wallet
+ORD0750,2025-07-19,Desk,Furniture,3,4748.38,14245.14,Mansoura,Mobile Wallet
+ORD0751,2025-02-03,Desk,Furniture,2,3111.29,6222.58,Alexandria,Mobile Wallet
+ORD0752,2025-02-25,Office Chair,Furniture,4,4251.14,17004.56,Giza,Credit Card
+ORD0753,2025-11-16,Water Bottle,Accessories,2,125.73,251.46,Aswan,Credit Card
+ORD0754,2025-11-21,Notebook,Stationery,2,91.97,183.94,Alexandria,Mobile Wallet
+ORD0755,2025-03-21,Desk,Furniture,2,2578.78,5157.56,Mansoura,Cash
+ORD0756,2025-02-18,Headphones,Electronics,3,656.71,1970.13,Aswan,Bank Transfer
+ORD0757,2025-06-26,Laptop,Electronics,5,20058.78,100293.90,Mansoura,Cash
+ORD0758,2025-07-09,Desk,Furniture,5,6279.92,31399.60,Tanta,Mobile Wallet
+ORD0759,2025-01-04,Office Chair,Furniture,3,4636.25,13908.75,Alexandria,Credit Card
+ORD0760,2025-11-01,Desk,Furniture,2,6344.69,12689.38,Tanta,Mobile Wallet
+ORD0761,2025-08-24,Water Bottle,Accessories,4,124.31,497.24,Mansoura,Mobile Wallet
+ORD0762,2025-03-19,Notebook,Stationery,3,45.16,135.48,Mansoura,Cash
+ORD0763,2025-09-25,Headphones,Electronics,3,779.44,2338.32,Alexandria,Credit Card
+ORD0764,2025-06-05,Office Chair,Furniture,1,2361.86,2361.86,Giza,Cash
+ORD0765,2025-10-23,Headphones,Electronics,3,1278.44,3835.32,Tanta,Credit Card
+ORD0766,2025-09-08,Water Bottle,Accessories,5,213.35,1066.75,Cairo,Cash
+ORD0767,2025-06-04,Desk,Furniture,4,3135.85,12543.40,Aswan,Cash
+ORD0768,2025-01-03,Laptop,Electronics,5,30705.45,153527.25,Aswan,Bank Transfer
+ORD0769,2025-11-04,Notebook,Stationery,5,95.39,476.95,Mansoura,Credit Card
+ORD0770,2025-06-05,Water Bottle,Accessories,3,187.64,562.92,Tanta,Cash
+ORD0771,2025-07-18,Laptop,Electronics,3,26859.66,80578.98,Mansoura,Mobile Wallet
+ORD0772,2025-08-29,Headphones,Electronics,4,2106.64,8426.56,Giza,Bank Transfer
+ORD0773,2025-07-11,Desk,Furniture,1,6079.17,6079.17,Alexandria,Credit Card
+ORD0774,2025-07-04,Office Chair,Furniture,1,5442.22,5442.22,Alexandria,Credit Card
+ORD0775,2025-11-06,Headphones,Electronics,1,629.50,629.50,Mansoura,Credit Card
+ORD0776,2025-10-22,Backpack,Accessories,5,936.70,4683.50,Cairo,Bank Transfer
+ORD0777,2025-08-27,Office Chair,Furniture,1,3787.93,3787.93,Alexandria,Cash
+ORD0778,2025-05-11,Laptop,Electronics,3,25224.71,75674.13,Giza,Credit Card
+ORD0779,2025-03-21,Desk,Furniture, 3 ,6778.79,13557.58,Tanta,Credit Card
+ORD0780,2025-06-02,Laptop,Electronics,1,24999.26,24999.26,Cairo,Credit Card
+ORD0781,2025-10-11,Water Bottle,Accessories,2,140.83,281.66,Aswan,Mobile Wallet
+ORD0782,2025-03-20,Office Chair,Furniture,3,4213.19,12639.57,Cairo,Bank Transfer
+ORD0783,2025-08-17,Smartphone,Electronics,1,17716.16,17716.16,Tanta,Credit Card
+ORD0784,2025-01-07,Backpack,Accessories,1,1070.11,1070.11,Tanta,Mobile Wallet
+ORD0785,2025-07-17,Office Chair,Furniture,5,2084.29,10421.45,Tanta,Mobile Wallet
+ORD0786,2025-06-02,Backpack,Accessories,5,1135.50,5677.50,Tanta,Mobile Wallet
+ORD0787,2025-03-31,Backpack,Accessories,5,813.33,4066.65,Cairo,Mobile Wallet
+ORD0788,2025-03-07,Notebook,Stationery,4,73.92,295.68,Giza,Cash
+ORD0789,2025-02-27,Notebook,Stationery,2,49.73,99.46,Alexandria,Bank Transfer
+ORD0790,2025-11-12,Headphones,Electronics,1,1831.01,1831.01,Giza,Cash
+ORD0791,2025-06-19,Laptop,Electronics,2,22470.89,44941.78,Aswan,Credit Card
+ORD0792,08-06-2025,Backpack,Accessories,1,711.47,711.47,Alexandria,Bank Transfer
+ORD0793,2025-04-08,Water Bottle,Accessories,4,247.70,990.80,Mansoura,Bank Transfer
+ORD0794,2025-02-14,Laptop,Electronics,4,21318.55,85274.20,Mansoura,Mobile Wallet
+ORD0795,2025-08-08,Smartphone,Electronics,1,7535.39,7535.39,Mansoura,Credit Card
+ORD0796,2025-08-17,Notebook,Stationery,4,43.02,172.08,Giza,Cash
+ORD0797,2025-06-29,Smartphone,Electronics,2,9351.16,18702.32,Giza,Bank Transfer
+ORD0798,2025-10-04,Laptop,Electronics,3,20611.56,61834.68,Mansoura,Cash
+ORD0799,2025-02-14,Backpack,Accessories,2,456.73,913.46,Aswan,Mobile Wallet
+ORD0800,2025-08-04,Laptop,Electronics,4,29516.00,118064.00,Mansoura,Mobile Wallet
+ORD0801,2025-10-03,Desk,Furniture,1,5832.12,5832.12,Giza,Bank Transfer
+ORD0802,2025-06-03,Office Chair,Furniture,5,4498.50,22492.50,Mansoura,Credit Card
+ORD0803,2025-09-22,Smartphone,Electronics,2,16803.21,33606.42,Aswan,Bank Transfer
+ORD0804,2025-04-10,Office Chair,Furniture,3,3533.66,10600.98,Mansoura,Mobile Wallet
+ORD0805,2025-08-01,Water Bottle,Accessories,4,330.60,1322.40,Cairo,Bank Transfer
+ORD0806,2025-02-21,Headphones,Electronics,2,1725.00,3450.00,Aswan,Cash
+ORD0807,2025-11-22,Backpack,Accessories,4,685.08,2740.32,Cairo,Bank Transfer
+ORD0808,2025-05-14,Water Bottle,Accessories,5,275.15,1375.75,Giza,Bank Transfer
+ORD0809,2025-12-30,Water Bottle,Accessories,4,231.24,924.96,Giza,Cash
+ORD0810,2025-08-31,Office Chair,Furniture,3,3962.63,11887.89,Aswan,Mobile Wallet
+ORD0811,2025-07-05,Desk,Furniture,4,3415.87,13663.48,Cairo,Cash
+ORD0812,2025-07-16,Office Chair,Furniture,4,3620.55,14482.20,Cairo,Mobile Wallet
+ORD0813,2025-09-13,Water Bottle,Accessories,5,186.16,930.80,Aswan,Credit Card
+ORD0814,2025-05-28,Office Chair,Furniture,2,3214.83,6429.66,Mansoura,Credit Card
+ORD0815,2025-08-02,Notebook,Stationery,5,35.98,179.90,Aswan,Mobile Wallet
+ORD0816,2025-02-06,Headphones,Electronics,5,1581.78,7908.90,Aswan,Mobile Wallet
+ORD0817,2025-08-18,Desk,Furniture,1,5378.65,5378.65,Cairo,Bank Transfer
+ORD0818,2025-08-26,Desk,Furniture,2,6763.46,13526.92,Cairo,Mobile Wallet
+ORD0819,2025-11-18,Desk,Furniture,4,5313.71,21254.84,Mansoura,Mobile Wallet
+ORD0820,2025-09-18,Notebook,Stationery,5,79.63,398.15,Mansoura,Cash
+ORD0821,2025-10-17,Headphones,Electronics,1,803.82,803.82,Aswan,Bank Transfer
+ORD0822,2025-10-26,Water Bottle,Accessories,2,267.44,534.88,Giza,Mobile Wallet
+ORD0823,2025-02-07,Notebook,Stationery,5,50.67,253.35,Aswan,Credit Card
+ORD0824,2025-01-27,Water Bottle,Accessories,3,264.99,794.97,Cairo,Credit Card
+ORD0825,2025-11-23,Office Chair,Furniture,2,2428.81,4857.62,Aswan,Credit Card
+ORD0826,2025-06-30,Headphones,Electronics,4,1750.93,7003.72,Aswan,Bank Transfer
+ORD0827,2025-12-26,Backpack,Accessories,3,1280.63,3841.89,Mansoura,Cash
+ORD0828,2025-03-07,Desk,Furniture,2,4781.52,9563.04,Cairo,Cash
+ORD0829,2025-10-29,Notebook,Stationery,4,82.55,330.20,Alexandria,Credit Card
+ORD0830,2025-06-26,Laptop,Electronics,5,18369.84,91849.20,Cairo,Mobile Wallet
+ORD0831,2025-12-10,Backpack,Accessories,5,460.11,2300.55,Alexandria,Credit Card
+ORD0832,2025-03-26,Notebook,Stationery,4,53.06,212.24,Aswan,Mobile Wallet
+ORD0833,2025-01-07,Headphones,Electronics,1,1141.86,1141.86,Giza,Mobile Wallet
+ORD0834,2025-05-20,Smartphone,Electronics,4,11573.60,46294.40,Tanta,Cash
+ORD0835,2025-07-30,Backpack,Accessories,2,520.48,1040.96,Mansoura,Bank Transfer
+ORD0836,2025-01-07,Water Bottle,Accessories,4,231.22,924.88,Alexandria,Bank Transfer
+ORD0837,2025-10-28,Notebook,Stationery,3,79.78,239.34,Alexandria,Mobile Wallet
+ORD0838,2025-01-23,Notebook,Stationery,3,44.25,132.75,Cairo,Bank Transfer
+ORD0839,2025-10-20,Desk,Furniture,3,3332.35,9997.05,Alexandria,Mobile Wallet
+ORD0840,2025-02-17,Backpack,Accessories,5,803.25,4016.25,Mansoura,Bank Transfer
+ORD0841,2025-10-05,Laptop,Electronics,4,27565.67,110262.68,Cairo,Credit Card
+ORD0842,2025-12-29,Headphones,Electronics,4,1494.57,5978.28,Mansoura,Cash
+ORD0843,2025-12-09,Laptop,Electronics,5,23895.02,119475.10,Tanta,Mobile Wallet
+ORD0844,2025-12-02,Notebook,Stationery,3,28.95,86.85,Giza,Credit Card
+ORD0844,2025-10-08,Headphones,Electronics,3,1980.62,5941.86,Cairo,Credit Card
+ORD0846,2025-03-12,Notebook,Stationery,1,42.44,42.44,Cairo,Bank Transfer
+ORD0847,2025-01-26,Smartphone,Electronics,3,17496.11,52488.33,Aswan,Bank Transfer
+ORD0848,2025-09-27,Headphones,Electronics,1,687.26,687.26,Tanta,Cash
+ORD0849,2025-02-19,Desk,Furniture,2,4330.36,8660.72,Giza,Bank Transfer
+ORD0850,2025-10-18,Headphones,Electronics,4,1939.15,7756.60,Aswan,Bank Transfer
+ORD0851,2025-12-11,Office Chair,Furniture,3,5231.04,15693.12,Aswan,Cash
+ORD0852,2025-08-17,Water Bottle,Accessories,1,199.88,199.88,Alexandria,Bank Transfer
+ORD0853,2025-08-12,Office Chair,Furniture,4,5345.95,21383.80,Alexandria,Mobile Wallet
+ORD0854,2025-05-16,Office Chair,Furniture,2,1839.11,3678.22,Aswan,Mobile Wallet
+ORD0855,2025-10-29,Desk,Furniture,4,4626.02,18504.08,Tanta,Credit Card
+ORD0856,2025-12-07,Backpack,Accessories,2,1254.94,2509.88,Cairo,Cash
+ORD0857,2025-10-13,Desk,Furniture,5,5974.58,29872.90,Giza,Mobile Wallet
+ORD0858,2025-10-28,Desk,Furniture,5,3956.82,19784.10,Cairo,Cash
+ORD0859,2025-04-13,Headphones,Electronics,4,1553.14,6212.56,Alexandria,Cash
+ORD0860,2025-12-01,Laptop,Electronics,5,30054.01,150270.05,Aswan,Bank Transfer
+ORD0861,2025-12-04,Headphones,Electronics,4,1502.77,6011.08,Alexandria,Credit Card
+ORD0862,2025-02-14,Headphones,Electronics,2,1051.90,2103.80,Mansoura,Cash
+ORD0863,2025-11-14,Water Bottle,Accessories,1,284.91,284.91,Cairo,Mobile Wallet
+ORD0864,2025-07-05,Office Chair,Furniture,2,3126.80,6253.60,Tanta,Cash
+ORD0865,2025-07-20,Desk,Furniture,2,3608.22,7216.44,Alexandria,Cash
+ORD0866,2025-04-24,Laptop,Electronics,5,18198.04,90990.20,Cairo,Cash
+ORD0867,2025-06-07,Office Chair,Furniture,1,2131.21,2131.21,Tanta,Bank Transfer
+ORD0868,2025-04-16,Smartphone,Electronics,1,13191.34,13191.34,Mansoura,Mobile Wallet
+ORD0869,2025-08-28,Office Chair,Furniture,1,5307.83,5307.83,Mansoura,Cash
+ORD0870,2025-12-17,Backpack,Accessories,3,1174.74,3524.22,Giza,Credit Card
+ORD0871,2025-05-24,Desk,Furniture,3,3812.29,11436.87,Giza,Mobile Wallet
+ORD0872,2025-04-09,Laptop,Electronics,5,21233.76,106168.80,Alexandria,Bank Transfer
+ORD0873,2025-04-21,Backpack,Accessories,1,829.44,829.44,Aswan,Bank Transfer
+ORD0874,2025-03-06,Notebook,Stationery,2,51.49,102.98,Tanta,Credit Card
+ORD0875,2025-06-23,Smartphone,Electronics,5,14205.80,71029.00,Giza,Mobile Wallet
+ORD0876,2025-08-26,Office Chair,Furniture,4,2298.93,9195.72,Giza,Credit Card
+ORD0877,2025-06-10,Water Bottle,Accessories,4,251.96,1007.84,Mansoura,Mobile Wallet
+ORD0878,2025-12-24,Desk,Furniture,2,2845.49,5690.98,Mansoura,Cash
+ORD0879,2025-06-25,Desk,Furniture,3,6400.45,19201.35,Giza,Cash
+ORD0880,2025-01-17,Desk,Furniture,3,5935.80,17807.40,Cairo,Credit Card
+ORD0881,2025-11-16,Notebook,Stationery,3,61.11,183.33,Giza,Cash
+ORD0882,2025-09-17,Desk,Furniture,1,5185.21,5185.21,Mansoura,Credit Card
+ORD0883,2025-05-07,Notebook,Stationery,2,77.58,155.16,Cairo,Mobile Wallet
+ORD0884,2025-10-25,Headphones,Electronics,2,1125.24,2250.48,Giza,Bank Transfer
+ORD0885,2025-09-20,Office Chair,Furniture,1,3088.20,3088.20,Giza,Credit Card
+ORD0886,2025-07-25,Desk,Furniture,3,5365.52,16096.56,Aswan,Mobile Wallet
+ORD0887,2025-05-03,Water Bottle,Accessories,3,184.04,552.12,Tanta,Credit Card
+ORD0888,2025-03-30,Backpack,Accessories,5,1243.77,6218.85,Tanta,Bank Transfer
+ORD0889,2025-06-18, notebook ,Electronics,4,29381.76,117527.04,Cairo,Credit Card
+ORD0890,2025-10-17,Desk,Furniture,3,3963.38,11890.14,Mansoura,Cash
+ORD0891,2025-09-28,Backpack,Accessories,2,524.26,1048.52,Tanta,Cash
+ORD0892,2025-04-02,Headphones,Electronics,2,585.64,1171.28,Mansoura,Mobile Wallet
+ORD0893,2025-02-02,Desk,Furniture,3,6154.46,18463.38,Giza,Mobile Wallet
+ORD0894,2025-03-04,Backpack,Accessories,3,404.90,1214.70,Tanta,Bank Transfer
+ORD0895,2025-08-20,Water Bottle,Accessories,2,86.53,173.06,Mansoura,Cash
+ORD0896,2025-01-21,Backpack,Accessories,1,446.25,446.25,Alexandria,Credit Card
+ORD0897,2025-06-10,Laptop,Electronics,3,18205.80,54617.40,Alexandria,Bank Transfer
+ORD0898,2025-08-10,Headphones,Electronics,5,1155.36,5776.80,Cairo,Bank Transfer
+ORD0899,2025-04-12,Office Chair,Furniture,5,4968.00,24840.00,Mansoura,Credit Card
+ORD0900,2025-01-17,Office Chair,Furniture,1,4245.66,4245.66,Aswan,Cash
+ORD0901,2025-06-10,Notebook,Stationery,5,58.80,294.00,Mansoura,Cash
+ORD0902,2025-06-05,Office Chair,Furniture,5,2168.12,10840.60,Aswan,Credit Card
+ORD0903,2025-09-10,Headphones,Electronics,1,1908.32,1908.32,Mansoura,Bank Transfer
+ORD0904,2025-09-28,Water Bottle,Accessories,5,169.64,848.20,Alexandria,Mobile Wallet
+ORD0905,2025-06-10,Backpack,Accessories,3,741.26,2223.78,Giza,Credit Card
+ORD0906,2025-11-15,Office Chair,Furniture,5,4984.27,24921.35,Alexandria,Credit Card
+ORD0907,2025-07-24,Water Bottle,Accessories,4,296.65,1186.60,Mansoura,Bank Transfer
+ORD0908,2025-12-15,Laptop,Electronics,1,30890.36,30890.36,Cairo,Bank Transfer
+ORD0909,2025-11-20,Office Chair,Furniture,1,5367.87,5367.87,Giza,Credit Card
+ORD0910,2025-06-19,Headphones,Electronics,3,2046.32,6138.96,Cairo,Credit Card
+ORD0911,2025-03-24,Smartphone,Electronics,1,16663.20,16663.20,Mansoura,Cash
+ORD0912,2025-04-27,Notebook,Stationery,5,29.45,147.25,Aswan,Credit Card
+ORD0913,2025-09-30,Headphones,Electronics,2,2492.53,,Giza,Cash
+ORD0914,2025-09-21,Office Chair,Furniture,5,3045.41,15227.05,Giza,Mobile Wallet
+ORD0915,2025-05-06,Office Chair,Furniture,3,2708.87,8126.61,Giza,Bank Transfer
+ORD0916,2025-10-30,Office Chair,Furniture,4,2619.85,10479.40,Aswan,Mobile Wallet
+ORD0917,2025-04-05,Office Chair,Furniture,5,2966.40,14832.00,Aswan,Bank Transfer
+ORD0918,2025-01-09,Laptop,Electronics,5,19195.67,95978.35,Aswan,Mobile Wallet
+ORD0919,2025-11-22,Notebook,Stationery,3,57.01,171.03,Mansoura,Mobile Wallet
+ORD0920,2025-05-17,Notebook,Stationery,3,69.56,208.68,Cairo,Mobile Wallet
+ORD0921,2025-05-29,Notebook,Stationery,1,-150.00,25.70,Tanta,Credit Card
+ORD0922,2025-03-13,Headphones,Electronics,3,2209.54,6628.62,Tanta,Bank Transfer
+ORD0923,2025-08-31,Smartphone,Electronics,1,14342.56,14342.56,Aswan,Bank Transfer
+ORD0924,2025-06-05,Notebook,Stationery,1,61.74,61.74,Giza,Mobile Wallet
+ORD0925,2025-11-30,Laptop,Electronics,4,29453.84,117815.36,Tanta,Cash
+ORD0926,2025-06-23,Desk,Furniture,2,5074.52,10149.04,Giza,Cash
+ORD0927,2025-12-05,Water Bottle,Accessories,1,101.93,101.93,Cairo,Credit Card
+ORD0928,2025-04-26,Desk,Furniture,2,3849.33,7698.66,Tanta,Cash
+ORD0929,2025-10-06,Notebook,Stationery,1,45.74,45.74,Cairo,Bank Transfer
+ORD0930,2025-11-30,Notebook,Stationery,5,99.30,496.50,Aswan,Cash
+ORD0931,2025-04-07,Desk,Furniture,3,3549.63,10648.89,Aswan,Bank Transfer
+ORD0932,2025-04-10,Office Chair,Furniture,3,2461.80,7385.40,Mansoura,Cash
+ORD0933,2025-10-29,Smartphone,Electronics,2,13668.55,27337.10,Aswan,Cash
+ORD0934,2025-07-19,Backpack,Accessories,2,1144.62,2289.24,Alexandria,Mobile Wallet
+ORD0935,2025-06-05,Backpack,Accessories,5,425.01,2125.05,Cairo,Cash
+ORD0936,2025-08-22,Laptop,Electronics,5,19140.75,95703.75,Aswan,Cash
+ORD0937,2025-07-13,Notebook,Stationery,4,72.24,288.96,Giza,Credit Card
+ORD0938,2025-02-17,Headphones,Electronics,1,774.23,774.23,Giza,Credit Card
+ORD0939,2025-08-15,Water Bottle,Accessories,1,247.17,247.17,Mansoura,Mobile Wallet
+ORD0940,2025-09-15,Headphones,Electronics,5,1453.78,7268.90,Mansoura,Mobile Wallet
+ORD0941,2025-07-27,Laptop,Electronics,4,27837.31,111349.24,Mansoura,Credit Card
+ORD0942,2025-12-03,Laptop,Electronics,4,30762.36,123049.44,Aswan,Credit Card
+ORD0943,2025-08-02,Office Chair,Furniture,1,5046.10,5046.10,Aswan,Credit Card
+ORD0944,2025-11-29,Desk,Furniture,1,4238.78,4238.78,Tanta,Bank Transfer
+ORD0945,2025-10-19,Water Bottle,Accessories,2,320.26,640.52,Giza,Cash
+ORD0946,2025-10-22,Headphones,Electronics,2,1150.50,2301.00,Cairo,Cash
+ORD0947,2025-04-08,Laptop,Electronics,1,24509.90,24509.90,Tanta,Credit Card
+ORD0948,2025-09-27,Office Chair,Furniture,3,4704.42,14113.26,Cairo,Bank Transfer
+ORD0949,2025-05-12,Desk,Furniture,4,3376.26,13505.04,Tanta,Mobile Wallet
+ORD0950,2025-08-17,Laptop,Electronics,1,29320.97,29320.97,Giza,Cash
+ORD0951,2025-04-03,Laptop,Electronics,5,21955.77,109778.85,Cairo,Mobile Wallet
+ORD0952,2025-03-06,Smartphone,Electronics,5,7935.71,39678.55,Mansoura,Mobile Wallet
+ORD0953,2025-09-15,Water Bottle,Accessories,4,299.92,1199.68,Aswan,Credit Card
+ORD0954,2025-03-12,Desk,Furniture,2,4446.93,8893.86,Aswan,Credit Card
+ORD0955,2025-08-09,Office Chair,Furniture,5,2746.24,13731.20,Alexandria,Credit Card
+ORD0956,2025-10-22,Office Chair,Furniture,2,4374.56,8749.12,Cairo,Credit Card
+ORD0957,2025-11-04,Notebook,Stationery,3,66.50,199.50,Cairo,Cash
+ORD0958,2025-08-08,Headphones,Electronics,5,1643.36,8216.80,Mansoura,Credit Card
+ORD0959,2025-12-01,Headphones,Electronics,4,2202.89,8811.56,Giza,Credit Card
+ORD0960,2025-09-12,Office Chair,Furniture,4,2139.26,8557.04,Alexandria,Bank Transfer
+ORD0961,2025-04-17,Office Chair,Furniture,2,2382.49,4764.98,Giza,Bank Transfer
+ORD0962,2025-01-16,Desk,Furniture,2,3665.48,7330.96,Mansoura,Credit Card
+ORD0963,2025-09-30,Desk,Furniture,3,6058.85,18176.55,Cairo,Bank Transfer
+ORD0963,2025-05-19,Desk,Furniture,5,3492.90,17464.50,Cairo,Mobile Wallet
+ORD0965,2025-09-09,Laptop,Electronics,1,18403.64,18403.64,Mansoura,Cash
+ORD0966,2025-10-21,Laptop,Electronics,3,20837.93,62513.79,Mansoura,Bank Transfer
+ORD0967,2025-09-28,Headphones,Electronics,2,1540.69,3081.38,Tanta,Bank Transfer
+ORD0968,2025-05-19,Laptop,Electronics,2,30376.85,60753.70,Cairo,Cash
+ORD0969,2025-06-03,Office Chair,Furniture,1,5355.85,5355.85,Cairo,Credit Card
+ORD0970,2025-04-14,Laptop,Electronics,4,20041.95,80167.80,Tanta,Bank Transfer
+ORD0971,2025-04-02,Desk,Furniture,4,4415.50,17662.00,Cairo,Cash
+ORD0972,2025-12-10,Laptop,Electronics,5,25476.24,127381.20,Cairo,Cash
+ORD0973,2025-10-06,Backpack,Accessories,4,753.34,3013.36,Giza,Cash
+ORD0974,2025-01-12,Smartphone,Electronics,5,12339.49,61697.45,Tanta,Mobile Wallet
+ORD0975,2025-03-31,Smartphone,Electronics,4,10280.51,41122.04,Tanta,Credit Card
+ORD0976,2025-06-14,Laptop,Electronics,3,19250.15,57750.45,Giza,Mobile Wallet
+ORD0977,2025-10-06,Notebook,Stationery,5,46.27,231.35,Giza,Cash
+ORD0978,2025-05-23,Water Bottle,Accessories,3,123.52,370.56,Aswan,Bank Transfer
+ORD0979,2025-05-05,Headphones,Electronics,5,1020.10,5100.50,Tanta,Bank Transfer
+ORD0980,2025-03-03,Office Chair,Furniture,4,2450.21,9800.84,Giza,Cash
+ORD0981,2025-08-11,Office Chair,Furniture,3,4156.87,12470.61,Mansoura,Mobile Wallet
+ORD0982,2025-08-03,Backpack,Accessories,5,889.46,4447.30,Cairo,Credit Card
+ORD0983,2025-12-07,Notebook,Stationery,2,49.35,98.70,Tanta,Mobile Wallet
+ORD0984,2025-07-16,Backpack,Accessories,3,668.23,2004.69,Aswan,Mobile Wallet
+ORD0985,2025-07-19,Backpack,Accessories,5,572.18,2860.90,Mansoura,Mobile Wallet
+ORD0986,2025-06-05,Office Chair,Furniture,4,2883.49,11533.96,Mansoura,Bank Transfer
+ORD0987,2025-01-17,Headphones,Electronics,5,838.10,4190.50,Mansoura,Bank Transfer
+ORD0988,2025-09-21,Headphones,Electronics,4,1085.88,4343.52,Tanta,Credit Card
+ORD0989,2025-04-04,Laptop,Electronics,4,21746.07,86984.28,Giza,Bank Transfer
+ORD0990,2025-12-18,Notebook,Stationery,5,33.87,169.35,Alexandria,Bank Transfer
+ORD0991,2025-02-01,Laptop,Electronics,4,19527.72,78110.88,Aswan,Mobile Wallet
+ORD0992,2025-12-11,Headphones,Electronics,2,1705.06,3410.12,Giza,Bank Transfer
+ORD0993,2025-08-08,Water Bottle,Accessories,4,86.04,344.16,Giza,Mobile Wallet
+ORD0994,2025-07-27,Backpack,Accessories,1,1336.33,1336.33,Mansoura,Credit Card
+ORD0995,2025-11-30,Smartphone,Electronics,5,16005.17,80025.85,Mansoura,Cash
+ORD0996,2025-10-11,Office Chair,Furniture,1,5422.14,5422.14,Alexandria,Cash
+ORD0997,2025-10-23,Notebook,Stationery,2,60.12,120.24,Cairo,Credit Card
+ORD0998,2025-06-11,Backpack,Accessories,2,1149.34,2298.68,Mansoura,Credit Card
+ORD0999,2025-01-15,Backpack,Accessories,2,1027.69,2055.38,Tanta,Bank Transfer
+ORD1000,2025-09-05,Water Bottle,Accessories,4,196.19,784.76,Mansoura,Bank Transfer
